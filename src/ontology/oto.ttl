@@ -908,7 +908,8 @@ xsd:string rdf:type rdfs:Datatype .
 :OTO_00020110 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020112 ;
               <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
-              rdfs:label "road transport"@en .
+              rdfs:label "road transportation network"@en ;
+              OEO:OEO_00020426 "https://github.com/OpenEnergyPlatform/open-transport-ontology/issues/83" .
 
 
 ###  https://w3id.org/oto/OTO_00020111
@@ -930,7 +931,8 @@ xsd:string rdf:type rdfs:Datatype .
 :OTO_00020113 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020112 ;
               <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
-              rdfs:label "rail transport"@en .
+              rdfs:label "rail transportation network"@en ;
+              OEO:OEO_00020426 "https://github.com/OpenEnergyPlatform/open-transport-ontology/issues/83" .
 
 
 ###  https://w3id.org/oto/OTO_00020114
