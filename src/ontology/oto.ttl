@@ -1570,7 +1570,7 @@ xsd:string rdf:type rdfs:Datatype .
 :OTO_00020202 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020194 ;
               <http://purl.obolibrary.org/obo/IAO_0000115> "Data collection method in which the respondent reads or listens to the questions, and enters the responses by him/herself; no live interviewer is present, or participates in the questionnaire administration."@en ;
-              <http://purl.obolibrary.org/obo/IAO_0000118> "questionaire" ;
+              <http://purl.obolibrary.org/obo/IAO_0000118> "questionnaire" ;
               rdfs:label "survey"@en ;
               <http://www.w3.org/2004/02/skos/core#exactMatch> "http://rdf-vocabulary.ddialliance.org/cv/ModeOfCollection/5.0.1/35e4248" ;
               OEO:OEO_00020426 "https://github.com/OpenEnergyPlatform/open-transport-ontology/issues/49" .
