@@ -19,7 +19,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 - Versionnumber in OTO.ttl [(#70)](https://github.com/OpenEnergyPlatform/open-transport-ontology/pull/70)
--  
+- changed labels for OTO_00020110 from road transport to road transportation network (#84)(https://github.com/OpenEnergyPlatform/open-transport-ontology/pull/84)
+- changed labels for OTO_00020113 from rail transport to rail transportation network (#84)(https://github.com/OpenEnergyPlatform/open-transport-ontology/pull/84)
+
 ### Removed
 
 ## [0.2.1] - 2026-05-13
