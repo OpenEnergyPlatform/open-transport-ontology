@@ -82,8 +82,7 @@ OEO:OEO_00020426 rdf:type owl:AnnotationProperty ;
 :OTO_00020005 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020004 ;
               obo:IAO_0000115 "Size is a quantity of an entity that quantifies its spatial extend."@en ;
-              rdfs:label "size"@en ;
-              skos:exactMatch "IAO:0000233" .
+              rdfs:label "size"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020006
@@ -306,7 +305,7 @@ OEO:OEO_00020426 rdf:type owl:AnnotationProperty ;
               rdfs:subClassOf :OTO_00020038 ;
               obo:IAO_0000115 "A passenger is an agent who travels in a vehicle."@en ;
               rdfs:label "passenger"@en ;
-              skos:exactMatch "https://openenergyplatform.org/ontology/oeo/OEO_00010264" .
+              skos:exactMatch OEO:OEO_00010264 .
 
 
 ###  https://w3id.org/oto/OTO_00020038
@@ -314,7 +313,7 @@ OEO:OEO_00020426 rdf:type owl:AnnotationProperty ;
               rdfs:subClassOf obo:BFO_0000023 ;
               obo:IAO_0000115 "Agent is a role of a person or organisation that directs its activity towards achieving goals."@en ;
               rdfs:label "agent"@en ;
-              skos:exactMatch "https://openenergyplatform.org/ontology/oeo/OEO_00000051" .
+              skos:exactMatch OEO:OEO_00000051 .
 
 
 ###  https://w3id.org/oto/OTO_00020039
@@ -374,7 +373,7 @@ OEO:OEO_00020426 rdf:type owl:AnnotationProperty ;
               rdfs:subClassOf obo:BFO_0000017 ;
               obo:IAO_0000115 "A demand is a realizable entity that is characterised by a person, organisation or object needing it for a specific purpose."@en ;
               rdfs:label "demand"@en ;
-              skos:exactMatch "https://openenergyplatform.org/ontology/oeo/OEO_00140040" .
+              skos:exactMatch OEO:OEO_00140040 .
 
 
 ###  https://w3id.org/oto/OTO_00020047
@@ -500,9 +499,9 @@ OEO:OEO_00020426 rdf:type owl:AnnotationProperty ;
               rdfs:subClassOf :OTO_00020211 ;
               obo:IAO_0000115 "A vehicle is a means of transport which is built to transport participants in a journey."@en ;
               rdfs:label "vehicle"@en ;
-              skos:closeMatch "http://schema.org/Vehicle" ,
-                              "http://www.ontologyrepository.com/CommonCoreOntologies/Vehicle" ,
-                              "https://openenergyplatform.org/ontology/oeo/OEO_00010023" ;
+              skos:closeMatch schema:Vehicle ,
+                              cco:Vehicle ,
+                              OEO:OEO_00010023 ;
               OEO:OEO_00020426 "https://github.com/OpenEnergyPlatform/open-transport-ontology/issues/42" .
 
 
@@ -511,7 +510,7 @@ OEO:OEO_00020426 rdf:type owl:AnnotationProperty ;
               rdfs:subClassOf obo:BFO_0000030 ;
               obo:IAO_0000115 "An artificial object is an object that was deliberately manufactured by humans to address a particular purpose."@en ;
               rdfs:label "artificial object"@en ;
-              skos:exactMatch "https://openenergyplatform.org/ontology/oeo/OEO_00000061" .
+              skos:exactMatch OEO:OEO_00000061 .
 
 
 ###  https://w3id.org/oto/OTO_00020065
@@ -519,7 +518,7 @@ OEO:OEO_00020426 rdf:type owl:AnnotationProperty ;
               rdfs:subClassOf :OTO_00020063 ;
               obo:IAO_0000115 "An electric vehicle (abbreviated as EV) is a vehicle that uses one or more electric traction motors."@en ;
               rdfs:label "electric vehicle"@en ;
-              skos:exactMatch "https://openenergyplatform.org/ontology/oeo/OEO_00000146" .
+              skos:exactMatch OEO:OEO_00000146 .
 
 
 ###  https://w3id.org/oto/OTO_00020066
@@ -584,8 +583,8 @@ OEO:OEO_00020426 rdf:type owl:AnnotationProperty ;
               obo:IAO_0000115 "A truck is a road vehicle designed to transport freight, carry specialized payloads of perform other utilitarian work."@en ;
               obo:IAO_0000118 "lorry"@en ;
               rdfs:label "truck"@en ;
-              skos:closeMatch "http://purl.obolibrary.org/obo/ENVO_01000602" ,
-                              "https://openenergyplatform.org/ontology/oeo/OEO_00010278" ;
+              skos:closeMatch obo:ENVO_01000602 ,
+                              OEO:OEO_00010278 ;
               OEO:OEO_00020426 "https://github.com/OpenEnergyPlatform/open-transport-ontology/issues/42" .
 
 
@@ -618,8 +617,8 @@ OEO:OEO_00020426 rdf:type owl:AnnotationProperty ;
               obo:IAO_0000115 "An air vehicle is a vehicle that is able to fly by gaining support from the air."@en ;
               rdfs:label "air vehicle"@en ;
               skos:closeMatch obo:ENVO_01001488 ,
-                              "http://www.ontologyrepository.com/CommonCoreOntologies/Aircraft" ,
-                              "https://openenergyplatform.org/ontology/oeo/OEO_00010292" ;
+                              cco:Aircraft ,
+                              OEO:OEO_00010292 ;
               OEO:OEO_00020426 "https://github.com/OpenEnergyPlatform/open-transport-ontology/issues/42" .
 
 
@@ -628,7 +627,7 @@ OEO:OEO_00020426 rdf:type owl:AnnotationProperty ;
               rdfs:subClassOf :OTO_00020078 ;
               obo:IAO_0000115 "A helicopter is a type of air vehicle in which lift and thrust are supplied by spinning rotors."@en ;
               rdfs:label "helicopter"@en ;
-              skos:closeMatch "https://openenergyplatform.org/ontology/oeo/OEO_00010294" ;
+              skos:closeMatch OEO:OEO_00010294 ;
               OEO:OEO_00020426 "https://github.com/OpenEnergyPlatform/open-transport-ontology/issues/42" .
 
 
@@ -637,7 +636,7 @@ OEO:OEO_00020426 rdf:type owl:AnnotationProperty ;
               rdfs:subClassOf :OTO_00020078 ;
               obo:IAO_0000115 "An airplane is a fixed wing air vehicle that flies through the air."@en ;
               rdfs:label "airplane"@en ;
-              skos:closeMatch "https://openenergyplatform.org/ontology/oeo/OEO_00010293" ;
+              skos:closeMatch OEO:OEO_00010293 ;
               OEO:OEO_00020426 "https://github.com/OpenEnergyPlatform/open-transport-ontology/issues/42" .
 
 
@@ -647,8 +646,8 @@ OEO:OEO_00020426 rdf:type owl:AnnotationProperty ;
               obo:IAO_0000115 "An Automobile is a road vehicle with a motor and wheels which drives on roads. They primarily transport passengers."@en ;
               obo:IAO_0000118 "car"@en ;
               rdfs:label "automobile"@en ;
-              skos:closeMatch "http://www.ontologyrepository.com/CommonCoreOntologies/Automobile" ,
-                              "https://openenergyplatform.org/ontology/oeo/OEO_00010276" ;
+              skos:closeMatch cco:Automobile ,
+                              OEO:OEO_00010276 ;
               OEO:OEO_00020426 "https://github.com/OpenEnergyPlatform/open-transport-ontology/issues/42" .
 
 
@@ -719,9 +718,9 @@ OEO:OEO_00020426 rdf:type owl:AnnotationProperty ;
                               "motorbike"@en ,
                               "trike"@en ;
               rdfs:label "motorcycle"@en ;
-              skos:closeMatch "http://purl.obolibrary.org/obo/ENVO_01000615" ,
-                              "http://www.ontologyrepository.com/CommonCoreOntologies/Motorcycle" ,
-                              "https://openenergyplatform.org/ontology/oeo/OEO_00010284" ;
+              skos:closeMatch obo:ENVO_01000615 ,
+                              cco:Motorcycle ,
+                              OEO:OEO_00010284 ;
               OEO:OEO_00020426 "https://github.com/OpenEnergyPlatform/open-transport-ontology/issues/42" .
 
 
@@ -731,9 +730,9 @@ OEO:OEO_00020426 rdf:type owl:AnnotationProperty ;
               obo:IAO_0000115 "A bicycle is a human powered pedal driven single track road vehicle with two wheels attached to a frame, one behind the other."@en ;
               obo:IAO_0000118 "Bike"@en ;
               rdfs:label "bicycle"@en ;
-              skos:closeMatch "http://purl.obolibrary.org/obo/ENVO_01000614" ,
-                              "http://www.ontologyrepository.com/CommonCoreOntologies/Bicycle" ,
-                              "https://openenergyplatform.org/ontology/oeo/OEO_00010279" ;
+              skos:closeMatch obo:ENVO_01000614 ,
+                              cco:Bicycle ,
+                              OEO:OEO_00010279 ;
               OEO:OEO_00020426 "https://github.com/OpenEnergyPlatform/open-transport-ontology/issues/42" .
 
 
@@ -750,8 +749,8 @@ OEO:OEO_00020426 rdf:type owl:AnnotationProperty ;
               obo:IAO_0000118 "autobus"@en ,
                               "omnibus"@en ;
               rdfs:label "bus"@en ;
-              skos:closeMatch "http://purl.obolibrary.org/obo/ENVO_01000611" ,
-                              "https://openenergyplatform.org/ontology/oeo/OEO_00010277" ;
+              skos:closeMatch obo:ENVO_01000611 ,
+                              OEO:OEO_00010277 ;
               OEO:OEO_00020426 "https://github.com/OpenEnergyPlatform/open-transport-ontology/issues/42" .
 
 
@@ -804,7 +803,7 @@ OEO:OEO_00020426 rdf:type owl:AnnotationProperty ;
               rdfs:subClassOf obo:BFO_0000027 ;
               obo:IAO_0000115 "A population is an aggregate of people in a spatial region."@en ;
               rdfs:label "population"@en ;
-              skos:exactMatch "https://openenergyplatform.org/ontology/oeo/OEO_00230013" .
+              skos:exactMatch OEO:OEO_00230013 .
 
 
 ###  https://w3id.org/oto/OTO_00020102
@@ -819,7 +818,7 @@ OEO:OEO_00020426 rdf:type owl:AnnotationProperty ;
               rdfs:subClassOf :OTO_00020101 ;
               obo:IAO_0000115 "The labour force is the population of people ages 15 and older who supply labour to the production of goods and services.  It includes people who are currently employed and people who are unemployed but seeking work as well as first-time job-seekers"@en ;
               rdfs:label "labour force"@en ;
-              skos:exactMatch "https://openenergyplatform.org/ontology/oeo/OEO_00230016" .
+              skos:exactMatch OEO:OEO_00230016 .
 
 
 ###  https://w3id.org/oto/OTO_00020104
@@ -827,7 +826,7 @@ OEO:OEO_00020426 rdf:type owl:AnnotationProperty ;
               rdfs:subClassOf :OTO_00020101 ;
               obo:IAO_0000115 "A rural population is a population living in rural areas, as defined by national statistical offices."@en ;
               rdfs:label "rural population"@en ;
-              skos:exactMatch "https://openenergyplatform.org/ontology/oeo/OEO_00230015" .
+              skos:exactMatch OEO:OEO_00230015 .
 
 
 ###  https://w3id.org/oto/OTO_00020105
@@ -835,7 +834,7 @@ OEO:OEO_00020426 rdf:type owl:AnnotationProperty ;
               rdfs:subClassOf :OTO_00020101 ;
               obo:IAO_0000115 "An urban population is a population living in urban areas, as defined by national statistical offices."@en ;
               rdfs:label "urban population"@en ;
-              skos:exactMatch "https://openenergyplatform.org/ontology/oeo/OEO_00230014" .
+              skos:exactMatch OEO:OEO_00230014 .
 
 
 ###  https://w3id.org/oto/OTO_00020106
@@ -843,7 +842,7 @@ OEO:OEO_00020426 rdf:type owl:AnnotationProperty ;
               rdfs:subClassOf :OTO_00020101 ;
               obo:IAO_0000115 "The working age population is the population of people aged 15 to 65."@en ;
               rdfs:label "working age population"@en ;
-              skos:exactMatch "https://openenergyplatform.org/ontology/oeo/OEO_00230017" .
+              skos:exactMatch OEO:OEO_00230017 .
 
 
 ###  https://w3id.org/oto/OTO_00020107
@@ -953,7 +952,7 @@ OEO:OEO_00020426 rdf:type owl:AnnotationProperty ;
 :OTO_00020121 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020119 ;
               obo:IAO_0000115 ""@en ;
-              rdfs:label "long-distrance transport"@en .
+              rdfs:label "long-distance transport"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020122
@@ -976,7 +975,7 @@ OEO:OEO_00020426 rdf:type owl:AnnotationProperty ;
               rdfs:subClassOf obo:BFO_0000027 ;
               obo:IAO_0000115 "A portion of matter is an aggregate of material entities that have a state of matter."@en ;
               rdfs:label "portion of matter"@en ;
-              skos:exactMatch "https://openenergyplatform.org/ontology/oeo/OEO_00000331" .
+              skos:exactMatch OEO:OEO_00000331 .
 
 
 ###  https://w3id.org/oto/OTO_00020125
@@ -984,7 +983,7 @@ OEO:OEO_00020426 rdf:type owl:AnnotationProperty ;
               rdfs:subClassOf :OTO_00020124 ;
               obo:IAO_0000115 "A fuel is a portion of matter that has the disposition to be an energy carrier and that has a fuel role."@en ;
               rdfs:label "fuel"@en ;
-              skos:exactMatch "https://openenergyplatform.org/ontology/oeo/OEO_00000173" .
+              skos:exactMatch OEO:OEO_00000173 .
 
 
 ###  https://w3id.org/oto/OTO_00020126
@@ -999,7 +998,7 @@ OEO:OEO_00020426 rdf:type owl:AnnotationProperty ;
               rdfs:subClassOf :OTO_00020138 ;
               obo:IAO_0000115 "A model is a continuant to represent a system and its behaviours in a simplified or idealised way."@en ;
               rdfs:label "model"@de ;
-              skos:exactMatch "https://openenergyplatform.org/ontology/oeo/OEO_00020352" .
+              skos:exactMatch OEO:OEO_00020352 .
 
 
 ###  https://w3id.org/oto/OTO_00020128
@@ -1077,7 +1076,7 @@ OEO:OEO_00020426 rdf:type owl:AnnotationProperty ;
               rdfs:subClassOf obo:BFO_0000031 ;
               obo:IAO_0000115 "A generically dependent continuant that is about some thing."@en ;
               rdfs:label "information content entity"@de ;
-              skos:exactMatch "http://purl.obolibrary.org/obo/IAO_0000030" .
+              skos:exactMatch obo:IAO_0000030 .
 
 
 ###  https://w3id.org/oto/OTO_00020139
@@ -1085,7 +1084,7 @@ OEO:OEO_00020426 rdf:type owl:AnnotationProperty ;
               rdfs:subClassOf :OTO_00020138 ;
               obo:IAO_0000115 "A scenario is an information content entity that contains statements about a possible future development based on a coherent and internally consistent set of assumptions and their motivation."@en ;
               rdfs:label "scenario"@en ;
-              skos:exactMatch "https://openenergyplatform.org/ontology/oeo/OEO_00000364" .
+              skos:exactMatch OEO:OEO_00000364 .
 
 
 ###  https://w3id.org/oto/OTO_00020140
@@ -1099,7 +1098,7 @@ OEO:OEO_00020426 rdf:type owl:AnnotationProperty ;
               rdfs:subClassOf obo:BFO_0000141 ;
               obo:IAO_0000115 "An organisation is an immaterial entity that has the organisation role and there exists some sort of legal framework that recognises the entity and its continued existence."@en ;
               rdfs:label "organisation"@en ;
-              skos:exactMatch "https://openenergyplatform.org/ontology/oeo/OEO_00030022" .
+              skos:exactMatch OEO:OEO_00030022 .
 
 
 ###  https://w3id.org/oto/OTO_00020142
@@ -1130,7 +1129,7 @@ OEO:OEO_00020426 rdf:type owl:AnnotationProperty ;
               rdfs:subClassOf :OTO_00020064 ;
               obo:IAO_0000115 "A transport network component is an artificial object that is part of a transport network."@en ;
               rdfs:label "transport network component"@en ;
-              skos:exactMatch "https://openenergyplatform.org/ontology/oeo/OEO_00320021" .
+              skos:exactMatch OEO:OEO_00320021 .
 
 
 ###  https://w3id.org/oto/OTO_00020148
@@ -1138,7 +1137,7 @@ OEO:OEO_00020426 rdf:type owl:AnnotationProperty ;
               rdfs:subClassOf :OTO_00020147 ;
               obo:IAO_0000115 "A bridge is a transport network component that spans a physical obstacle without blocking the way underneath."@en ;
               rdfs:label "bridge"@en ;
-              skos:exactMatch "https://openenergyplatform.org/ontology/oeo/OEO_00320023" .
+              skos:exactMatch OEO:OEO_00320023 .
 
 
 ###  https://w3id.org/oto/OTO_00020149
@@ -1146,7 +1145,7 @@ OEO:OEO_00020426 rdf:type owl:AnnotationProperty ;
               rdfs:subClassOf :OTO_00020147 ;
               obo:IAO_0000115 "A canal is a transport network component that is an artificially created waterway."@en ;
               rdfs:label "canal"@en ;
-              skos:exactMatch "https://openenergyplatform.org/ontology/oeo/OEO_00320026" .
+              skos:exactMatch OEO:OEO_00320026 .
 
 
 ###  https://w3id.org/oto/OTO_00020150
@@ -1154,7 +1153,7 @@ OEO:OEO_00020426 rdf:type owl:AnnotationProperty ;
               rdfs:subClassOf :OTO_00020147 ;
               obo:IAO_0000115 "A railway is a transport network component that can only be used by trains"@en ;
               rdfs:label "railway"@en ;
-              skos:exactMatch "https://openenergyplatform.org/ontology/oeo/OEO_00320025" .
+              skos:exactMatch OEO:OEO_00320025 .
 
 
 ###  https://w3id.org/oto/OTO_00020151
@@ -1162,7 +1161,7 @@ OEO:OEO_00020426 rdf:type owl:AnnotationProperty ;
               rdfs:subClassOf :OTO_00020147 ;
               obo:IAO_0000115 "A road is a transport network component with an artificial surface that allows transport for road vehicles."@en ;
               rdfs:label "road"@en ;
-              skos:exactMatch "https://openenergyplatform.org/ontology/oeo/OEO_00320022" .
+              skos:exactMatch OEO:OEO_00320022 .
 
 
 ###  https://w3id.org/oto/OTO_00020152
@@ -1170,23 +1169,23 @@ OEO:OEO_00020426 rdf:type owl:AnnotationProperty ;
               rdfs:subClassOf :OTO_00020147 ;
               obo:IAO_0000115 "A transport hub is a transport network component that allows the exchange of people and/or goods."@en ;
               rdfs:label "transport hub"@en ;
-              skos:exactMatch "https://openenergyplatform.org/ontology/oeo/OEO_00320027" .
+              skos:exactMatch OEO:OEO_00320027 .
 
 
 ###  https://w3id.org/oto/OTO_00020153
 :OTO_00020153 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020152 ;
               rdfs:label "airport"@en ;
-              skos:exactMatch "An airport is a transport hub for airplanes."@en ,
-                              "https://openenergyplatform.org/ontology/oeo/OEO_00320035" .
+              obo:IAO_0000115 "An airport is a transport hub for airplanes."@en ;
+              skos:exactMatch OEO:OEO_00320035 .
 
 
 ###  https://w3id.org/oto/OTO_00020154
 :OTO_00020154 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020152 ;
               rdfs:label "bus station"@en ;
-              skos:exactMatch "A bus station is a transport hub for busses." ,
-                              "https://openenergyplatform.org/ontology/oeo/OEO_00320031" .
+              obo:IAO_0000115 "A bus station is a transport hub for busses."@en ;
+              skos:exactMatch  OEO:OEO_00320031 .
 
 
 ###  https://w3id.org/oto/OTO_00020155
@@ -1194,7 +1193,7 @@ OEO:OEO_00020426 rdf:type owl:AnnotationProperty ;
               rdfs:subClassOf :OTO_00020152 ;
               obo:IAO_0000115 "A port is a transport hub for ships."@en ;
               rdfs:label "port"@en ;
-              skos:exactMatch "https://openenergyplatform.org/ontology/oeo/OEO_00320032" .
+              skos:exactMatch OEO:OEO_00320032 .
 
 
 ###  https://w3id.org/oto/OTO_00020156
@@ -1202,7 +1201,7 @@ OEO:OEO_00020426 rdf:type owl:AnnotationProperty ;
               rdfs:subClassOf :OTO_00020152 ;
               obo:IAO_0000115 "A train station is a transport hub for trains."@en ;
               rdfs:label "train station"@en ;
-              skos:exactMatch "https://openenergyplatform.org/ontology/oeo/OEO_00320028" .
+              skos:exactMatch OEO:OEO_00320028 .
 
 
 ###  https://w3id.org/oto/OTO_00020157
@@ -1262,7 +1261,7 @@ OEO:OEO_00020426 rdf:type owl:AnnotationProperty ;
               rdfs:subClassOf obo:BFO_0000006 ;
               obo:IAO_0000115 "A region of relevance is a spatial region that is used in a study or analysis, or is part of spatial planning."@en ;
               rdfs:label "region of relevance"@en ;
-              skos:exactMatch "https://openenergyplatform.org/ontology/oeo/OEO_00360020" .
+              skos:exactMatch OEO:OEO_00360020 .
 
 
 ###  https://w3id.org/oto/OTO_00020165
@@ -1270,7 +1269,7 @@ OEO:OEO_00020426 rdf:type owl:AnnotationProperty ;
               rdfs:subClassOf :OTO_00020164 ;
               obo:IAO_0000115 "A protected area is a region of relevance that has the protected area role."@en ;
               rdfs:label "protected area"@en ;
-              skos:exactMatch "https://openenergyplatform.org/ontology/oeo/OEO_00240022"@en .
+              skos:exactMatch OEO:OEO_00240022 .
 
 
 ###  https://w3id.org/oto/OTO_00020166
@@ -1278,7 +1277,7 @@ OEO:OEO_00020426 rdf:type owl:AnnotationProperty ;
               rdfs:subClassOf :OTO_00020164 ;
               obo:IAO_0000115 "A suitable region is a region of relevance that has the suitable region role."@en ;
               rdfs:label "suitable area"@en ;
-              skos:exactMatch "https://openenergyplatform.org/ontology/oeo/OEO_00360031" .
+              skos:exactMatch OEO:OEO_00360031 .
 
 
 ###  https://w3id.org/oto/OTO_00020167
@@ -1461,7 +1460,7 @@ OEO:OEO_00020426 rdf:type owl:AnnotationProperty ;
               rdfs:subClassOf :OTO_00020193 ;
               obo:IAO_0000115 "Modeling or imitative representation of real-world processes, events, or systems, often using computer programs." ;
               rdfs:label "simulation"@en ;
-              skos:exactMatch "http://rdf-vocabulary.ddialliance.org/cv/ModeOfCollection/5.0.1/4f502b5" ;
+              skos:exactMatch <http://rdf-vocabulary.ddialliance.org/cv/ModeOfCollection/5.0.1/4f502b5> ;
               OEO:OEO_00020426 "https://github.com/OpenEnergyPlatform/open-transport-ontology/issues/49" .
 
 
@@ -1470,7 +1469,7 @@ OEO:OEO_00020426 rdf:type owl:AnnotationProperty ;
               rdfs:subClassOf obo:BFO_0000015 ;
               obo:IAO_0000115 "A model calculation is a process of solving mathematical equations of a model."@en ;
               rdfs:label "model calculation"@en ;
-              skos:exactMatch "https://openenergyplatform.org/ontology/oeo/OEO_00000275" .
+              skos:exactMatch OEO:OEO_00000275 .
 
 
 ###  https://w3id.org/oto/OTO_00020194
@@ -1521,7 +1520,7 @@ OEO:OEO_00020426 rdf:type owl:AnnotationProperty ;
               rdfs:subClassOf :OTO_00020194 ;
               obo:IAO_0000115 "Registering by mechanical or electronic means, in a form that allows the information to be retrieved and/or reproduced. For example, images or sounds on disc or magnetic tape." ;
               rdfs:label "observation"@en ;
-              skos:exactMatch "http://rdf-vocabulary.ddialliance.org/cv/ModeOfCollection/5.0.1/c5564d2" ;
+              skos:exactMatch <http://rdf-vocabulary.ddialliance.org/cv/ModeOfCollection/5.0.1/c5564d2> ;
               OEO:OEO_00020426 "https://github.com/OpenEnergyPlatform/open-transport-ontology/issues/49" .
 
 
@@ -1538,7 +1537,7 @@ OEO:OEO_00020426 rdf:type owl:AnnotationProperty ;
               obo:IAO_0000115 "Data collection method in which the respondent reads or listens to the questions, and enters the responses by him/herself; no live interviewer is present, or participates in the questionnaire administration."@en ;
               obo:IAO_0000118 "questionnaire" ;
               rdfs:label "survey"@en ;
-              skos:exactMatch "http://rdf-vocabulary.ddialliance.org/cv/ModeOfCollection/5.0.1/35e4248" ;
+              skos:exactMatch <http://rdf-vocabulary.ddialliance.org/cv/ModeOfCollection/5.0.1/35e4248> ;
               OEO:OEO_00020426 "https://github.com/OpenEnergyPlatform/open-transport-ontology/issues/49" .
 
 
@@ -1612,8 +1611,8 @@ OEO:OEO_00020426 rdf:type owl:AnnotationProperty ;
               rdfs:subClassOf :OTO_00020063 ;
               obo:IAO_0000115 "A space vehicle is a vehicle that is designed to travel and operate in outer space." ;
               rdfs:label "space vehicle"@en ;
-              skos:closeMatch "http://purl.obolibrary.org/obo/ENVO_01003000" ,
-                              "http://www.ontologyrepository.com/CommonCoreOntologies/Spacecraft" ;
+              skos:closeMatch obo:ENVO_01003000 ,
+                              cco:Spacecraft ;
               OEO:OEO_00020426 "https://github.com/OpenEnergyPlatform/open-transport-ontology/issues/42" .
 
 
@@ -1666,7 +1665,7 @@ OEO:OEO_00020426 rdf:type owl:AnnotationProperty ;
               obo:IAO_0000118 "boat"@en ,
                               "waterborn vehicle"@en ;
               rdfs:label "ship"@en ;
-              skos:closeMatch "https://openenergyplatform.org/ontology/oeo/OEO_00010286" ;
+              skos:closeMatch OEO:OEO_00010286 ;
               OEO:OEO_00020426 "https://github.com/OpenEnergyPlatform/open-transport-ontology/issues/42" .
 
 
@@ -1675,7 +1674,7 @@ OEO:OEO_00020426 rdf:type owl:AnnotationProperty ;
               rdfs:subClassOf :OTO_00020063 ;
               obo:IAO_0000115 "A motorised vehicle is a vehicle that uses a motor for propulsion."@en ;
               rdfs:label "motorised vehicle"@en ;
-              skos:closeMatch "https://openenergyplatform.org/ontology/oeo/OEO_00010291/" ;
+              skos:closeMatch OEO:OEO_00010291 ;
               OEO:OEO_00020426 "https://github.com/OpenEnergyPlatform/open-transport-ontology/issues/42" .
 
 
@@ -1700,7 +1699,7 @@ OEO:OEO_00020426 rdf:type owl:AnnotationProperty ;
               rdfs:subClassOf :OTO_00020194 ;
               obo:IAO_0000115 "Imaging is a process that produces an image of something"@en ;
               rdfs:label "imaging"@de ;
-              skos:exactMatch "https://purl.allotrope.org/ontologies/process#AFP_0003774" ;
+              skos:exactMatch <https://purl.allotrope.org/ontologies/process#AFP_0003774> ;
               OEO:OEO_00020426 "https://github.com/OpenEnergyPlatform/open-transport-ontology/issues/49" .
 
 
