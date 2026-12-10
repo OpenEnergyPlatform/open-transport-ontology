@@ -11,78 +11,40 @@ For each version, important additions, changes and removals are listed here.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [Unreleased]
+
+## [0.3.0] - 2026-12-10
 
 
 ### Added
-
+- added more common prefixes
 
 ### Changed
+- version number in OTO.ttl [(#70)](https://github.com/OpenEnergyPlatform/open-transport-ontology/pull/70)
+- new definitions for classes counting, questionnaire, imaging, simulation, recording [(#82)](https://github.com/OpenEnergyPlatform/open-transport-ontology/pull/82)
+- changed labels for OTO_00020110 from road transport to road transportation network [(#84)](https://github.com/OpenEnergyPlatform/open-transport-ontology/pull/84)
+- changed labels for OTO_00020113 from rail transport to rail transportation network [(#84)](https://github.com/OpenEnergyPlatform/open-transport-ontology/pull/84)
+- fixed used of skos mapping relations (#85)
 
 ### Removed
 
 ## [0.2.1] - 2026-05-13
 
 ### Changed
-- Bug fix for documentation [(#65)](https://github.com/OpenEnergyPlatform/open-transport-ontology/pull/65) 
+- Bug fix for documentation [(#65)](https://github.com/OpenEnergyPlatform/open-transport-ontology/pull/65)
 
 
 ## [0.2.0] - 2026-05-12
 
 ### Added
-- Import Extended Relations Ontology from CCO [(#23)](https://github.com/OpenEnergyPlatform/open-transport-ontology/pull/23) 
-- Added MakeFile for automatic building [(#22)](https://github.com/OpenEnergyPlatform/open-transport-ontology/pull/22) 
-- Added CI for PR validation [(#39)](https://github.com/OpenEnergyPlatform/open-transport-ontology/pull/39) 
+- Import Extended Relations Ontology from CCO [(#23)](https://github.com/OpenEnergyPlatform/open-transport-ontology/pull/23)
+- Added MakeFile for automatic building [(#22)](https://github.com/OpenEnergyPlatform/open-transport-ontology/pull/22)
+- Added CI for PR validation [(#39)](https://github.com/OpenEnergyPlatform/open-transport-ontology/pull/39)
 - Introduction and scope added to README.rst and to the abstract of the ontology. [(#34)](https://github.com/OpenEnergyPlatform/open-transport-ontology/pull/34)
 - Add new class rail transport, road transport [(#44)](https://github.com/OpenEnergyPlatform/open-transport-ontology/pull/44)
 - Add new classes means of transport, air drone, ground drone, space drone, water drone, motorised vehicle, trailer, space vehicle, ship [(#52)](https://github.com/OpenEnergyPlatform/open-transport-ontology/pull/52)
 
 ### Changed
-- Double labels in en and de where changed to alternative terms in de 
-[(#43)](https://github.com/OpenEnergyPlatform/open-transport-ontology/pull/43)
-- Update a definition mode of transport, air transport, ground transport, motorised transport, water transport [(#44)](https://github.com/OpenEnergyPlatform/open-transport-ontology/pull/44)
-- Moved motorised transport as subclass of mode of transport [(#44)](https://github.com/OpenEnergyPlatform/open-transport-ontology/pull/44)
-- Updated classes: vehicle, air vehicle, airplane, helicopter, road vehicle, automobile, bicycle, bus, motorcycle, truck, trailer truck, water vehicle [(#52)](https://github.com/OpenEnergyPlatform/open-transport-ontology/pull/52)
-- All IRIs have been changed from http://w3id.org/oto/ to  https://w3id.org/oto/ [(#55)](https://github.com/OpenEnergyPlatform/open-transport-ontology/pull/55)
-- Rename repo name from OpenTransportOntology to open-transport-ontology according to ENERO naming conventions [(#58)](https://github.com/OpenEnergyPlatform/open-transport-ontology/pull/58)
-
-### Removed
-- Remove motorised transport as subclass of mode of transport [(#44)](https://github.com/OpenEnergyPlatform/open-transport-ontology/pull/44)
-
-## [0.2.0] - 2026-05-12
-
-### Added
-- Import Extended Relations Ontology from CCO [(#23)](https://github.com/OpenEnergyPlatform/open-transport-ontology/pull/23) 
-- Added MakeFile for automatic building [(#22)](https://github.com/OpenEnergyPlatform/open-transport-ontology/pull/22) 
-- Added CI for PR validation [(#39)](https://github.com/OpenEnergyPlatform/open-transport-ontology/pull/39) 
-- Introduction and scope added to README.rst and to the abstract of the ontology. [(#34)](https://github.com/OpenEnergyPlatform/open-transport-ontology/pull/34)
-- Add new class rail transport, road transport [(#44)](https://github.com/OpenEnergyPlatform/open-transport-ontology/pull/44)
-- Add new classes means of transport, air drone, ground drone, space drone, water drone, motorised vehicle, trailer, space vehicle, ship [(#52)](https://github.com/OpenEnergyPlatform/open-transport-ontology/pull/52)
-
-### Changed
-- Double labels in en and de where changed to alternative terms in de 
-[(#43)](https://github.com/OpenEnergyPlatform/open-transport-ontology/pull/43)
-- Update a definition mode of transport, air transport, ground transport, motorised transport, water transport [(#44)](https://github.com/OpenEnergyPlatform/open-transport-ontology/pull/44)
-- Moved motorised transport as subclass of mode of transport [(#44)](https://github.com/OpenEnergyPlatform/open-transport-ontology/pull/44)
-- Updated classes: vehicle, air vehicle, airplane, helicopter, road vehicle, automobile, bicycle, bus, motorcycle, truck, trailer truck, water vehicle [(#52)](https://github.com/OpenEnergyPlatform/open-transport-ontology/pull/52)
-- All IRIs have been changed from http://w3id.org/oto/ to  https://w3id.org/oto/ [(#55)](https://github.com/OpenEnergyPlatform/open-transport-ontology/pull/55)
-- Rename repo name from OpenTransportOntology to open-transport-ontology according to ENERO naming conventions [(#58)](https://github.com/OpenEnergyPlatform/open-transport-ontology/pull/58)
-
-### Removed
-- Remove motorised transport as subclass of mode of transport [(#44)](https://github.com/OpenEnergyPlatform/open-transport-ontology/pull/44)
-
-## [0.2.0] - 2026-05-12
-
-### Added
-- Import Extended Relations Ontology from CCO [(#23)](https://github.com/OpenEnergyPlatform/open-transport-ontology/pull/23) 
-- Added MakeFile for automatic building [(#22)](https://github.com/OpenEnergyPlatform/open-transport-ontology/pull/22) 
-- Added CI for PR validation [(#39)](https://github.com/OpenEnergyPlatform/open-transport-ontology/pull/39) 
-- Introduction and scope added to README.rst and to the abstract of the ontology. [(#34)](https://github.com/OpenEnergyPlatform/open-transport-ontology/pull/34)
-- Add new class rail transport, road transport [(#44)](https://github.com/OpenEnergyPlatform/open-transport-ontology/pull/44)
-- Add new classes means of transport, air drone, ground drone, space drone, water drone, motorised vehicle, trailer, space vehicle, ship [(#52)](https://github.com/OpenEnergyPlatform/open-transport-ontology/pull/52)
-
-### Changed
-- Double labels in en and de where changed to alternative terms in de 
+- Double labels in en and de where changed to alternative terms in de
 [(#43)](https://github.com/OpenEnergyPlatform/open-transport-ontology/pull/43)
 - Update a definition mode of transport, air transport, ground transport, motorised transport, water transport [(#44)](https://github.com/OpenEnergyPlatform/open-transport-ontology/pull/44)
 - Moved motorised transport as subclass of mode of transport [(#44)](https://github.com/OpenEnergyPlatform/open-transport-ontology/pull/44)
