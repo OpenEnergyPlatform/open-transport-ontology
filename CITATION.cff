@@ -32,7 +32,7 @@ authors:
 title: "Open Transport Ontology (OTO)"
 type: software
 license: CC0-1.0 OR MIT
-version: 0.2.1
+version: 0.3.0
 doi: null
-date-released: 2026-05-13
+date-released: 2026-10-12
 url: "https://github.com/OpenEnergyPlatform/open-transport-ontology/"
