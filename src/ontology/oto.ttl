@@ -475,8 +475,7 @@ OEO:OEO_00020426 rdf:type owl:AnnotationProperty ;
               rdfs:subClassOf obo:BFO_0000031 ;
               obo:IAO_0000115 ""@en ;
               obo:IAO_0000118 "Analysezertifikate"@de ;
-              rdfs:label "Axle bearing acceleration data"@en ,
-                         "analysis certificates"@en .
+              rdfs:label "analysis certificates"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020061
@@ -997,7 +996,7 @@ OEO:OEO_00020426 rdf:type owl:AnnotationProperty ;
 :OTO_00020127 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020138 ;
               obo:IAO_0000115 "A model is a continuant to represent a system and its behaviours in a simplified or idealised way."@en ;
-              rdfs:label "model"@de ;
+              rdfs:label "model"@en ;
               skos:exactMatch OEO:OEO_00020352 .
 
 
@@ -1075,7 +1074,7 @@ OEO:OEO_00020426 rdf:type owl:AnnotationProperty ;
 :OTO_00020138 rdf:type owl:Class ;
               rdfs:subClassOf obo:BFO_0000031 ;
               obo:IAO_0000115 "A generically dependent continuant that is about some thing."@en ;
-              rdfs:label "information content entity"@de ;
+              rdfs:label "information content entity"@en ;
               skos:exactMatch obo:IAO_0000030 .
 
 
@@ -1383,7 +1382,7 @@ OEO:OEO_00020426 rdf:type owl:AnnotationProperty ;
 :OTO_00020181 rdf:type owl:Class ;
               rdfs:subClassOf obo:BFO_0000144 ;
               rdfs:comment "Handlungen/Vorgänge bei Luftfahrt, Flughafenwesen"@de ;
-              rdfs:label "procedures at airports"@de .
+              rdfs:label "procedures at airports"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020182
@@ -1690,7 +1689,7 @@ OEO:OEO_00020426 rdf:type owl:AnnotationProperty ;
 :OTO_00020221 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020194 ;
               obo:IAO_0000115 "Counting is the process to determine the number of material or immaterial objects within a given scope (e.g., within a specific area or timeframe)."@en ;
-              rdfs:label "counting"@de ;
+              rdfs:label "counting"@en ;
               OEO:OEO_00020426 "https://github.com/OpenEnergyPlatform/open-transport-ontology/issues/49" .
 
 
@@ -1698,7 +1697,7 @@ OEO:OEO_00020426 rdf:type owl:AnnotationProperty ;
 :OTO_00020222 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020194 ;
               obo:IAO_0000115 "Imaging is a process that produces an image of something"@en ;
-              rdfs:label "imaging"@de ;
+              rdfs:label "imaging"@en ;
               skos:exactMatch <https://purl.allotrope.org/ontologies/process#AFP_0003774> ;
               OEO:OEO_00020426 "https://github.com/OpenEnergyPlatform/open-transport-ontology/issues/49" .
 
