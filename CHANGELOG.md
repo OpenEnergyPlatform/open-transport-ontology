@@ -14,12 +14,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
-- added new classes infrastructure system, road transportation infrastructure, rail transportation infrastructure, air transportation infrastructure, waterborne transporation infrastructure, ground transporation infrastructure, air transporation network, waterborne transporation network, ground transportation network [(#89)](https://github.com/OpenEnergyPlatform/open-transport-ontology/pull/89)
-- added definitions to transportation network, transportation infrastructure, rail transportation network, road transportation network [(#89)](https://github.com/OpenEnergyPlatform/open-transport-ontology/pull/89)
+- added new classes infrastructure system, road transportation infrastructure, rail transportation infrastructure, air transportation infrastructure, waterborne transporation infrastructure, ground transporation infrastructure, air transporation network, waterborne transporation network, ground transportation network [(#93)](https://github.com/OpenEnergyPlatform/open-transport-ontology/pull/93)
+- added definitions to transportation network, transportation infrastructure, rail transportation network, road transportation network [(#89)](https://github.com/OpenEnergyPlatform/open-transport-ontology/pull/93)
 
 ### Changed
 
-- changed false @en labels [(#89)](https://github.com/OpenEnergyPlatform/open-transport-ontology/pull/89)
+- changed false @en labels [(#93)](https://github.com/OpenEnergyPlatform/open-transport-ontology/pull/93)
 
 ### Removed
 
