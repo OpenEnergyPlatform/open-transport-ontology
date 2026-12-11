@@ -10,20 +10,32 @@ For each version, important additions, changes and removals are listed here.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
+## unreleased 
+
+### Added
+
+- added new classes infrastructure system, road transportation infrastructure, rail transportation infrastructure, air transportation infrastructure, waterborne transporation infrastructure, ground transporation infrastructure, air transporation network, waterborne transporation network, ground transportation network [(#89)](https://github.com/OpenEnergyPlatform/open-transport-ontology/pull/89)
+- added definitions to transportation network, transportation infrastructure, rail transportation network, road transportation network [(#89)](https://github.com/OpenEnergyPlatform/open-transport-ontology/pull/89)
+
+### Changed
+
+- changed false @en labels [(#89)](https://github.com/OpenEnergyPlatform/open-transport-ontology/pull/89)
+
+### Removed
 
 
 ## [0.3.0] - 2026-12-10
 
 
 ### Added
-- added more common prefixes
+- added more common prefixes [(#87)](https://github.com/OpenEnergyPlatform/open-transport-ontology/pull/87)
 
 ### Changed
 - version number in OTO.ttl [(#70)](https://github.com/OpenEnergyPlatform/open-transport-ontology/pull/70)
 - new definitions for classes counting, questionnaire, imaging, simulation, recording [(#82)](https://github.com/OpenEnergyPlatform/open-transport-ontology/pull/82)
 - changed labels for OTO_00020110 from road transport to road transportation network [(#84)](https://github.com/OpenEnergyPlatform/open-transport-ontology/pull/84)
 - changed labels for OTO_00020113 from rail transport to rail transportation network [(#84)](https://github.com/OpenEnergyPlatform/open-transport-ontology/pull/84)
-- fixed used of skos mapping relations (#85)
+- fixed used of skos mapping relations [(#87)](https://github.com/OpenEnergyPlatform/open-transport-ontology/pull/87)
 
 ### Removed
 
