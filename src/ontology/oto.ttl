@@ -2,82 +2,46 @@
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix OEO: <https://openenergyplatform.org/ontology/oeo/> .
 @prefix bfo: <http://purl.obolibrary.org/obo/bfo.owl#> .
+@prefix cco: <http://www.ontologyrepository.com/CommonCoreOntologies/> .
 @prefix dct: <http://purl.org/dc/terms/> .
+@prefix obo: <http://purl.obolibrary.org/obo/> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix xml: <http://www.w3.org/XML/1998/namespace> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 @prefix obda: <https://w3id.org/obda/vocabulary#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix schema: <http://schema.org/> .
 @base <https://w3id.org/oto/> .
 
 <https://w3id.org/oto/> rdf:type owl:Ontology ;
-                        owl:versionIRI <https://w3id.org/oto/develop/oto.ttl> ;
-                        owl:imports <https://w3id.org/oto/develop/oto-shared.ttl> ;
-                        dc:contributor "(0001) Mirjam Stappel (@stap-m)" ,
-                                       "(0002) Carsten Hoyer-Klick (@carstenhoyerklick)" ,
-                                       "(0003) Ludwig Hülk (@Ludee)" ,
-                                       "(0004) Eugenio Salvador Arellano Ruiz (@areleu)" ,
-                                       "(0005) Sirko Schindler (@SirkoS)" ,
-                                       "(0006) Daniel Krajzewicz (@dkrajzew)" ;
-                        dct:abstract """The Open Transport Ontology is a dynamic domain ontology for transportation systems modelling, updated regularly following a release cycle.  It has been inspired by the Open Energy Ontology (https://github.com/OpenEnergyPlatform/ontology) which is developed as part of the Open Energy Family (https://github.com/OpenEnergyPlatform).  The OTO is published on GitHub under an open source license. The OTO is constantly being extended.
+                         owl:versionIRI <https://w3id.org/oto/develop/oto.ttl> ;
+                         owl:imports <https://w3id.org/oto/develop/oto-shared.ttl> ;
+                         dc:contributor "(0001) Mirjam Stappel (@stap-m)" ,
+                                        "(0002) Carsten Hoyer-Klick (@carstenhoyerklick)" ,
+                                        "(0003) Ludwig Hülk (@Ludee)" ,
+                                        "(0004) Eugenio Salvador Arellano Ruiz (@areleu)" ,
+                                        "(0005) Sirko Schindler (@SirkoS)" ,
+                                        "(0006) Daniel Krajzewicz (@dkrajzew)" ;
+                         dct:abstract """The Open Transport Ontology is a dynamic domain ontology for transportation systems modelling, updated regularly following a release cycle.  It has been inspired by the Open Energy Ontology (https://github.com/OpenEnergyPlatform/ontology) which is developed as part of the Open Energy Family (https://github.com/OpenEnergyPlatform).  The OTO is published on GitHub under an open source license. The OTO is constantly being extended.
 
 This domain ontology is a collaborative effort to represent the context of transportation system analysis based on standard terminologies used by human experts in the field of research. It is designed to improve transparency and facilitate data integration, comparability and transparency of transport system modelling and scenario analysis. This ontology makes use of the Basic Formal Ontology (BFO) (https://github.com/OpenEnergyPlatform/ontology/wiki/BFO-Upper-Ontology-Classes) and its principles. It reuses several other ontologies."""@en ;
-                        dct:license <http://creativecommons.org/publicdomain/zero/1.0/> ;
-                        dct:title "Open Transport Ontology" ;
-                        <http://schema.org/citation> "Cite as: Open Transport Ontology v0.2.0"@en ;
-                        owl:versionInfo "0.2.0" .
+                         dct:license <http://creativecommons.org/publicdomain/zero/1.0/> ;
+                         dct:title "Open Transport Ontology" ;
+                         schema:citation "Cite as: Open Transport Ontology v0.2.1"@en ;
+                         owl:versionInfo "0.2.1" .
 
 #################################################################
 #    Annotation properties
 #################################################################
 
-###  http://purl.obolibrary.org/obo/IAO_0000233
-<http://purl.obolibrary.org/obo/IAO_0000233> rdf:type owl:AnnotationProperty .
-
-
-###  http://purl.org/dc/elements/1.1/contributor
-dc:contributor rdf:type owl:AnnotationProperty .
-
-
-###  http://purl.org/dc/elements/1.1/description
-dc:description rdf:type owl:AnnotationProperty .
-
-
-###  http://purl.org/dc/terms/license
-dct:license rdf:type owl:AnnotationProperty .
-
-
-###  http://purl.org/dc/terms/title
-dct:title rdf:type owl:AnnotationProperty .
-
-
-###  http://schema.org/citation
-<http://schema.org/citation> rdf:type owl:AnnotationProperty .
-
-
-###  http://www.w3.org/2000/01/rdf-schema#comment
-rdfs:comment rdf:type owl:AnnotationProperty .
-
-
 ###  https://openenergyplatform.org/ontology/oeo/OEO_00020426
 OEO:OEO_00020426 rdf:type owl:AnnotationProperty ;
-                 <http://purl.obolibrary.org/obo/IAO_0000115> "Road transport is a mode of transport which uses wheeled vehicles on roads."@en ;
+                 obo:IAO_0000115 "Road transport is a mode of transport which uses wheeled vehicles on roads."@en ;
                  rdfs:label "term tracker annotation"@en ;
                  OEO:OEO_00020426 "https://github.com/OpenEnergyPlatform/open-transport-ontology/issues/41" ;
-                 rdfs:subPropertyOf <http://purl.obolibrary.org/obo/IAO_0000116> .
-
-
-#################################################################
-#    Datatypes
-#################################################################
-
-###  http://www.w3.org/1999/02/22-rdf-syntax-ns#PlainLiteral
-rdf:PlainLiteral rdf:type rdfs:Datatype .
-
-
-###  http://www.w3.org/2001/XMLSchema#string
-xsd:string rdf:type rdfs:Datatype .
+                 rdfs:subPropertyOf obo:IAO_0000116 .
 
 
 #################################################################
@@ -86,381 +50,380 @@ xsd:string rdf:type rdfs:Datatype .
 
 ###  https://w3id.org/oto/OTO_00020000
 :OTO_00020000 rdf:type owl:Class ;
-              rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000019> ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> "Temperature is a quality representing the driving force for the flow of heat energy and is a measure of the heat content of a material entity."@en ;
+              rdfs:subClassOf obo:BFO_0000019 ;
+              obo:IAO_0000115 "Temperature is a quality representing the driving force for the flow of heat energy and is a measure of the heat content of a material entity."@en ;
               rdfs:label "temperature"@en ;
-              <http://www.w3.org/2004/02/skos/core#exactMatch> OEO:OEO_00010453 .
+              skos:exactMatch OEO:OEO_00010453 .
 
 
 ###  https://w3id.org/oto/OTO_00020001
 :OTO_00020001 rdf:type owl:Class ;
-              rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000019> ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
+              rdfs:subClassOf obo:BFO_0000019 ;
+              obo:IAO_0000115 ""@en ;
               rdfs:label "height"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020003
 :OTO_00020003 rdf:type owl:Class ;
-              rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000019> ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
+              rdfs:subClassOf obo:BFO_0000019 ;
+              obo:IAO_0000115 ""@en ;
               rdfs:label "granularity"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020004
 :OTO_00020004 rdf:type owl:Class ;
-              rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000019> ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> "A quantity is a quality of a material entity where the magnitude  of the quality can be quantified via a quantity value, which means that it can be expressed as a number and a unit."@en ;
+              rdfs:subClassOf obo:BFO_0000019 ;
+              obo:IAO_0000115 "A quantity is a quality of a material entity where the magnitude  of the quality can be quantified via a quantity value, which means that it can be expressed as a number and a unit."@en ;
               rdfs:label "quantity"@en ;
-              <http://www.w3.org/2004/02/skos/core#exactMatch> OEO:OEO_00340062 .
+              skos:exactMatch OEO:OEO_00340062 .
 
 
 ###  https://w3id.org/oto/OTO_00020005
 :OTO_00020005 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020004 ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> "Size is a quantity of an entity that quantifies its spatial extend."@en ;
-              rdfs:label "size"@en ;
-              <http://www.w3.org/2004/02/skos/core#exactMatch> "IAO:0000233" .
+              obo:IAO_0000115 "Size is a quantity of an entity that quantifies its spatial extend."@en ;
+              rdfs:label "size"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020006
 :OTO_00020006 rdf:type owl:Class ;
-              rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000019> ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
+              rdfs:subClassOf obo:BFO_0000019 ;
+              obo:IAO_0000115 ""@en ;
               rdfs:label "width"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020007
 :OTO_00020007 rdf:type owl:Class ;
-              rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000019> ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
+              rdfs:subClassOf obo:BFO_0000019 ;
+              obo:IAO_0000115 ""@en ;
               rdfs:label "loudness"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020008
 :OTO_00020008 rdf:type owl:Class ;
-              rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000019> ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> "" ;
+              rdfs:subClassOf obo:BFO_0000019 ;
+              obo:IAO_0000115 "" ;
               rdfs:label "conductivity"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020009
 :OTO_00020009 rdf:type owl:Class ;
-              rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000019> ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
-              <http://purl.obolibrary.org/obo/IAO_0000118> "distance"@en ;
+              rdfs:subClassOf obo:BFO_0000019 ;
+              obo:IAO_0000115 ""@en ;
+              obo:IAO_0000118 "distance"@en ;
               rdfs:label "length"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020010
 :OTO_00020010 rdf:type owl:Class ;
-              rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000019> ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
+              rdfs:subClassOf obo:BFO_0000019 ;
+              obo:IAO_0000115 ""@en ;
               rdfs:label "speed"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020011
 :OTO_00020011 rdf:type owl:Class ;
-              rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000019> ;
+              rdfs:subClassOf obo:BFO_0000019 ;
               rdfs:label "thermal comfort"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020012
 :OTO_00020012 rdf:type owl:Class ;
-              rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000019> ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
+              rdfs:subClassOf obo:BFO_0000019 ;
+              obo:IAO_0000115 ""@en ;
               rdfs:label "availability of water"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020013
 :OTO_00020013 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020010 ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
+              obo:IAO_0000115 ""@en ;
               rdfs:label "air speed"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020014
 :OTO_00020014 rdf:type owl:Class ;
-              rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000019> ;
+              rdfs:subClassOf obo:BFO_0000019 ;
               rdfs:label "registration of cars"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020015
 :OTO_00020015 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020016 ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
-              rdfs:label "greenhous gas emissions"@en .
+              obo:IAO_0000115 ""@en ;
+              rdfs:label "greenhouse gas emissions"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020016
 :OTO_00020016 rdf:type owl:Class ;
-              rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000019> ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
+              rdfs:subClassOf obo:BFO_0000019 ;
+              obo:IAO_0000115 ""@en ;
               rdfs:label "emission"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020017
 :OTO_00020017 rdf:type owl:Class ;
-              rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000019> ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
+              rdfs:subClassOf obo:BFO_0000019 ;
+              obo:IAO_0000115 ""@en ;
               rdfs:label "immission"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020018
 :OTO_00020018 rdf:type owl:Class ;
-              rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000019> ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
+              rdfs:subClassOf obo:BFO_0000019 ;
+              obo:IAO_0000115 ""@en ;
               rdfs:label "traffic flow"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020019
 :OTO_00020019 rdf:type owl:Class ;
-              rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000019> ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
+              rdfs:subClassOf obo:BFO_0000019 ;
+              obo:IAO_0000115 ""@en ;
               rdfs:label "person kilometers traveled"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020020
 :OTO_00020020 rdf:type owl:Class ;
-              rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000019> ;
+              rdfs:subClassOf obo:BFO_0000019 ;
               rdfs:label "national kilometer traveled"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020021
 :OTO_00020021 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020016 ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> "" ;
+              obo:IAO_0000115 "" ;
               rdfs:label "exhaust emissions"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020022
 :OTO_00020022 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020016 ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
+              obo:IAO_0000115 ""@en ;
               rdfs:label "particle emissions"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020023
 :OTO_00020023 rdf:type owl:Class ;
-              rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000019> ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
+              rdfs:subClassOf obo:BFO_0000019 ;
+              obo:IAO_0000115 ""@en ;
               rdfs:label "availability"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020024
 :OTO_00020024 rdf:type owl:Class ;
-              rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000019> ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
+              rdfs:subClassOf obo:BFO_0000019 ;
+              obo:IAO_0000115 ""@en ;
               rdfs:label "building type"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020025
 :OTO_00020025 rdf:type owl:Class ;
-              rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000019> ;
+              rdfs:subClassOf obo:BFO_0000019 ;
               rdfs:label "land use"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020026
 :OTO_00020026 rdf:type owl:Class ;
-              rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000019> ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
+              rdfs:subClassOf obo:BFO_0000019 ;
+              obo:IAO_0000115 ""@en ;
               rdfs:label "pulse"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020027
 :OTO_00020027 rdf:type owl:Class ;
-              rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000019> ;
+              rdfs:subClassOf obo:BFO_0000019 ;
               rdfs:label "trip attributes"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020028
 :OTO_00020028 rdf:type owl:Class ;
-              rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000019> ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
+              rdfs:subClassOf obo:BFO_0000019 ;
+              obo:IAO_0000115 ""@en ;
               rdfs:label "size classes"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020029
 :OTO_00020029 rdf:type owl:Class ;
-              rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000019> ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
+              rdfs:subClassOf obo:BFO_0000019 ;
+              obo:IAO_0000115 ""@en ;
               rdfs:label "trip purpose"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020030
 :OTO_00020030 rdf:type owl:Class ;
-              rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000019> ;
-              <http://purl.obolibrary.org/obo/IAO_0000118> "Einstellungen zu"@de ;
+              rdfs:subClassOf obo:BFO_0000019 ;
+              obo:IAO_0000118 "Einstellungen zu"@de ;
               rdfs:label "attitudes to"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020031
 :OTO_00020031 rdf:type owl:Class ;
-              rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000019> ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
+              rdfs:subClassOf obo:BFO_0000019 ;
+              obo:IAO_0000115 ""@en ;
               rdfs:label "impact"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020032
 :OTO_00020032 rdf:type owl:Class ;
-              rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000019> ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
-              <http://purl.obolibrary.org/obo/IAO_0000118> "Maut"@de ;
+              rdfs:subClassOf obo:BFO_0000019 ;
+              obo:IAO_0000115 ""@en ;
+              obo:IAO_0000118 "Maut"@de ;
               rdfs:label "toll"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020033
 :OTO_00020033 rdf:type owl:Class ;
-              rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000019> ;
-              <http://purl.obolibrary.org/obo/IAO_0000118> "Trassenentgelte"@de ;
+              rdfs:subClassOf obo:BFO_0000019 ;
+              obo:IAO_0000118 "Trassenentgelte"@de ;
               rdfs:label "Track charges"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020034
 :OTO_00020034 rdf:type owl:Class ;
-              rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000019> ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
+              rdfs:subClassOf obo:BFO_0000019 ;
+              obo:IAO_0000115 ""@en ;
               rdfs:label "weigthed average cost of capital"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020035
 :OTO_00020035 rdf:type owl:Class ;
-              rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000019> ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
+              rdfs:subClassOf obo:BFO_0000019 ;
+              obo:IAO_0000115 ""@en ;
               rdfs:label "equipment cost"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020036
 :OTO_00020036 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020038 ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
-              <http://purl.obolibrary.org/obo/IAO_0000118> "Funktionsträger"@de ;
+              obo:IAO_0000115 ""@en ;
+              obo:IAO_0000118 "Funktionsträger"@de ;
               rdfs:label "Officials (?)"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020037
 :OTO_00020037 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020038 ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> "A passenger is an agent who travels in a vehicle."@en ;
+              obo:IAO_0000115 "A passenger is an agent who travels in a vehicle."@en ;
               rdfs:label "passenger"@en ;
-              <http://www.w3.org/2004/02/skos/core#exactMatch> "https://openenergyplatform.org/ontology/oeo/OEO_00010264" .
+              skos:exactMatch OEO:OEO_00010264 .
 
 
 ###  https://w3id.org/oto/OTO_00020038
 :OTO_00020038 rdf:type owl:Class ;
-              rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000023> ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> "Agent is a role of a person or organisation that directs its activity towards achieving goals."@en ;
+              rdfs:subClassOf obo:BFO_0000023 ;
+              obo:IAO_0000115 "Agent is a role of a person or organisation that directs its activity towards achieving goals."@en ;
               rdfs:label "agent"@en ;
-              <http://www.w3.org/2004/02/skos/core#exactMatch> "https://openenergyplatform.org/ontology/oeo/OEO_00000051" .
+              skos:exactMatch OEO:OEO_00000051 .
 
 
 ###  https://w3id.org/oto/OTO_00020039
 :OTO_00020039 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020038 ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> "Verkehrsteilnehmer (VT) im straßenverkehrsrechtlichen Sinne ist, wer öffentliche Wege, Straßen und Plätze im Rahmen des Gemeingebrauchs benutzt."@de ;
-              <http://purl.obolibrary.org/obo/IAO_0000118> "Verkehrsteilnehmer"@de ;
-              <http://purl.obolibrary.org/obo/IAO_0000119> "https://de.wikipedia.org/wiki/Verkehrsteilnehmer"@de ;
+              obo:IAO_0000115 "Verkehrsteilnehmer (VT) im straßenverkehrsrechtlichen Sinne ist, wer öffentliche Wege, Straßen und Plätze im Rahmen des Gemeingebrauchs benutzt."@de ;
+              obo:IAO_0000118 "Verkehrsteilnehmer"@de ;
+              obo:IAO_0000119 "https://de.wikipedia.org/wiki/Verkehrsteilnehmer"@de ;
               rdfs:label "road user (?)"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020040
 :OTO_00020040 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020038 ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
+              obo:IAO_0000115 ""@en ;
               rdfs:label "Decision Makers"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020041
 :OTO_00020041 rdf:type owl:Class ;
-              rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000023> ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> "" ;
+              rdfs:subClassOf obo:BFO_0000023 ;
+              obo:IAO_0000115 "" ;
               rdfs:label "Transported Good"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020042
 :OTO_00020042 rdf:type owl:Class ;
-              rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000017> ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
+              rdfs:subClassOf obo:BFO_0000017 ;
+              obo:IAO_0000115 ""@en ;
               rdfs:label "sound"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020043
 :OTO_00020043 rdf:type owl:Class ;
-              rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000017> ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
+              rdfs:subClassOf obo:BFO_0000017 ;
+              obo:IAO_0000115 ""@en ;
               rdfs:label "transport demand"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020044
 :OTO_00020044 rdf:type owl:Class ;
-              rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000017> ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
-              <http://purl.obolibrary.org/obo/IAO_0000118> "Geräusch"@de ;
+              rdfs:subClassOf obo:BFO_0000017 ;
+              obo:IAO_0000115 ""@en ;
+              obo:IAO_0000118 "Geräusch"@de ;
               rdfs:label "noise"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020045
 :OTO_00020045 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020044 ;
-              <http://purl.obolibrary.org/obo/IAO_0000118> "Lärm"@de ;
+              obo:IAO_0000118 "Lärm"@de ;
               rdfs:label "exessive noise"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020046
 :OTO_00020046 rdf:type owl:Class ;
-              rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000017> ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> "A demand is a realizable entity that is characterised by a person, organisation or object needing it for a specific purpose."@en ;
+              rdfs:subClassOf obo:BFO_0000017 ;
+              obo:IAO_0000115 "A demand is a realizable entity that is characterised by a person, organisation or object needing it for a specific purpose."@en ;
               rdfs:label "demand"@en ;
-              <http://www.w3.org/2004/02/skos/core#exactMatch> "https://openenergyplatform.org/ontology/oeo/OEO_00140040" .
+              skos:exactMatch OEO:OEO_00140040 .
 
 
 ###  https://w3id.org/oto/OTO_00020047
 :OTO_00020047 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020046 ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> "" ;
+              obo:IAO_0000115 "" ;
               rdfs:label "charging demand"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020048
 :OTO_00020048 rdf:type owl:Class ;
-              rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000016> ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> "" ;
-              <http://purl.obolibrary.org/obo/IAO_0000118> "Belästigung"@de ;
+              rdfs:subClassOf obo:BFO_0000016 ;
+              obo:IAO_0000115 "" ;
+              obo:IAO_0000118 "Belästigung"@de ;
               rdfs:label "disturbance"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020049
 :OTO_00020049 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020138 ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
-              <http://purl.obolibrary.org/obo/IAO_0000118> "Achslagerbeschleunigungsdaten"@de .
+              obo:IAO_0000115 ""@en ;
+              obo:IAO_0000118 "Achslagerbeschleunigungsdaten"@de .
 
 
 ###  https://w3id.org/oto/OTO_00020050
 :OTO_00020050 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020138 ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
+              obo:IAO_0000115 ""@en ;
               rdfs:label "roadside weather"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020051
 :OTO_00020051 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020054 ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
+              obo:IAO_0000115 ""@en ;
               rdfs:label "multispectral image"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020052
 :OTO_00020052 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020138 ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
+              obo:IAO_0000115 ""@en ;
               rdfs:label "origin-destination matrix"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020053
 :OTO_00020053 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020138 ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
-              <http://purl.obolibrary.org/obo/IAO_0000118> "Tankbuch"@de ;
+              obo:IAO_0000115 ""@en ;
+              obo:IAO_0000118 "Tankbuch"@de ;
               rdfs:label "Fuel logbook"@en .
 
 
@@ -473,95 +436,95 @@ xsd:string rdf:type rdfs:Datatype .
 ###  https://w3id.org/oto/OTO_00020055
 :OTO_00020055 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020054 ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
+              obo:IAO_0000115 ""@en ;
               rdfs:label "radar image"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020056
 :OTO_00020056 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020054 ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
+              obo:IAO_0000115 ""@en ;
               rdfs:label "ortho photo"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020057
 :OTO_00020057 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020138 ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
+              obo:IAO_0000115 ""@en ;
               rdfs:label "demographic data"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020058
 :OTO_00020058 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020138 ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
-              <http://purl.obolibrary.org/obo/IAO_0000118> "weather data"@en ;
+              obo:IAO_0000115 ""@en ;
+              obo:IAO_0000118 "weather data"@en ;
               rdfs:label "meterological data"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020059
 :OTO_00020059 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020138 ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
-              <http://purl.obolibrary.org/obo/IAO_0000118> "Raumstrukturdaten"@de ;
+              obo:IAO_0000115 ""@en ;
+              obo:IAO_0000118 "Raumstrukturdaten"@de ;
               rdfs:label "spatial structure data"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020060
 :OTO_00020060 rdf:type owl:Class ;
-              rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000031> ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
-              <http://purl.obolibrary.org/obo/IAO_0000118> "Analysezertifikate"@de ;
+              rdfs:subClassOf obo:BFO_0000031 ;
+              obo:IAO_0000115 ""@en ;
+              obo:IAO_0000118 "Analysezertifikate"@de ;
               rdfs:label "Axle bearing acceleration data"@en ,
                          "analysis certificates"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020061
 :OTO_00020061 rdf:type owl:Class ;
-              rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000031> ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
-              <http://purl.obolibrary.org/obo/IAO_0000118> "Belüftungskonzepte"@de ;
+              rdfs:subClassOf obo:BFO_0000031 ;
+              obo:IAO_0000115 ""@en ;
+              obo:IAO_0000118 "Belüftungskonzepte"@de ;
               rdfs:label "ventilation concept"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020062
 :OTO_00020062 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020066 ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
+              obo:IAO_0000115 ""@en ;
               rdfs:label "DLR Mast without LSA component"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020063
 :OTO_00020063 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020211 ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> "A vehicle is a means of transport which is built to transport participants in a journey."@en ;
+              obo:IAO_0000115 "A vehicle is a means of transport which is built to transport participants in a journey."@en ;
               rdfs:label "vehicle"@en ;
-              <http://www.w3.org/2004/02/skos/core#closeMatch> "http://schema.org/Vehicle" ,
-                                                               "http://www.ontologyrepository.com/CommonCoreOntologies/Vehicle" ,
-                                                               "https://openenergyplatform.org/ontology/oeo/OEO_00010023" ;
+              skos:closeMatch schema:Vehicle ,
+                              cco:Vehicle ,
+                              OEO:OEO_00010023 ;
               OEO:OEO_00020426 "https://github.com/OpenEnergyPlatform/open-transport-ontology/issues/42" .
 
 
 ###  https://w3id.org/oto/OTO_00020064
 :OTO_00020064 rdf:type owl:Class ;
-              rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000030> ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> "An artificial object is an object that was deliberately manufactured by humans to address a particular purpose."@en ;
+              rdfs:subClassOf obo:BFO_0000030 ;
+              obo:IAO_0000115 "An artificial object is an object that was deliberately manufactured by humans to address a particular purpose."@en ;
               rdfs:label "artificial object"@en ;
-              <http://www.w3.org/2004/02/skos/core#exactMatch> "https://openenergyplatform.org/ontology/oeo/OEO_00000061" .
+              skos:exactMatch OEO:OEO_00000061 .
 
 
 ###  https://w3id.org/oto/OTO_00020065
 :OTO_00020065 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020063 ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> "An electric vehicle (abbreviated as EV) is a vehicle that uses one or more electric traction motors."@en ;
+              obo:IAO_0000115 "An electric vehicle (abbreviated as EV) is a vehicle that uses one or more electric traction motors."@en ;
               rdfs:label "electric vehicle"@en ;
-              <http://www.w3.org/2004/02/skos/core#exactMatch> "https://openenergyplatform.org/ontology/oeo/OEO_00000146" .
+              skos:exactMatch OEO:OEO_00000146 .
 
 
 ###  https://w3id.org/oto/OTO_00020066
 :OTO_00020066 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020147 ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
+              obo:IAO_0000115 ""@en ;
               rdfs:label "Mast"@en .
 
 
@@ -574,61 +537,61 @@ xsd:string rdf:type rdfs:Datatype .
 ###  https://w3id.org/oto/OTO_00020068
 :OTO_00020068 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020077 ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
+              obo:IAO_0000115 ""@en ;
               rdfs:label "road sign"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020069
 :OTO_00020069 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020063 ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
-              <http://purl.obolibrary.org/obo/IAO_0000118> "Schienenfahrzeug"@de ;
+              obo:IAO_0000115 ""@en ;
+              obo:IAO_0000118 "Schienenfahrzeug"@de ;
               rdfs:label "train"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020070
 :OTO_00020070 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020066 ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
+              obo:IAO_0000115 ""@en ;
               rdfs:label "Standmast"@de .
 
 
 ###  https://w3id.org/oto/OTO_00020071
 :OTO_00020071 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020069 ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
+              obo:IAO_0000115 ""@en ;
               rdfs:label "Tram"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020072
 :OTO_00020072 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020082 ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
+              obo:IAO_0000115 ""@en ;
               rdfs:label "Anzeigequerschnitt"@de .
 
 
 ###  https://w3id.org/oto/OTO_00020073
 :OTO_00020073 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020082 ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
+              obo:IAO_0000115 ""@en ;
               rdfs:label "Messquerschnitt"@de .
 
 
 ###  https://w3id.org/oto/OTO_00020074
 :OTO_00020074 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020090 ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> "A truck is a road vehicle designed to transport freight, carry specialized payloads of perform other utilitarian work."@en ;
-              <http://purl.obolibrary.org/obo/IAO_0000118> "lorry"@en ;
+              obo:IAO_0000115 "A truck is a road vehicle designed to transport freight, carry specialized payloads of perform other utilitarian work."@en ;
+              obo:IAO_0000118 "lorry"@en ;
               rdfs:label "truck"@en ;
-              <http://www.w3.org/2004/02/skos/core#closeMatch> "http://purl.obolibrary.org/obo/ENVO_01000602" ,
-                                                               "https://openenergyplatform.org/ontology/oeo/OEO_00010278" ;
+              skos:closeMatch obo:ENVO_01000602 ,
+                              OEO:OEO_00010278 ;
               OEO:OEO_00020426 "https://github.com/OpenEnergyPlatform/open-transport-ontology/issues/42" .
 
 
 ###  https://w3id.org/oto/OTO_00020075
 :OTO_00020075 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020074 ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> "A trailer truck is a truck that as an additional trailer."@en ;
+              obo:IAO_0000115 "A trailer truck is a truck that as an additional trailer."@en ;
               rdfs:label "trailer truck"@en ;
               OEO:OEO_00020426 "https://github.com/OpenEnergyPlatform/open-transport-ontology/issues/42" .
 
@@ -636,105 +599,105 @@ xsd:string rdf:type rdfs:Datatype .
 ###  https://w3id.org/oto/OTO_00020076
 :OTO_00020076 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020147 ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
-              <http://purl.obolibrary.org/obo/IAO_0000118> "Fahrgastunterstand"@de ;
+              obo:IAO_0000115 ""@en ;
+              obo:IAO_0000118 "Fahrgastunterstand"@de ;
               rdfs:label "passenger shelter"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020077
 :OTO_00020077 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020147 ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
+              obo:IAO_0000115 ""@en ;
               rdfs:label "Sinage"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020078
 :OTO_00020078 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020063 ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> "An air vehicle is a vehicle that is able to fly by gaining support from the air."@en ;
+              obo:IAO_0000115 "An air vehicle is a vehicle that is able to fly by gaining support from the air."@en ;
               rdfs:label "air vehicle"@en ;
-              <http://www.w3.org/2004/02/skos/core#closeMatch> "http://purl.obolibrary.org/obo/ENVO_01001488" ,
-                                                               "http://www.ontologyrepository.com/CommonCoreOntologies/Aircraft" ,
-                                                               "https://openenergyplatform.org/ontology/oeo/OEO_00010292" ;
+              skos:closeMatch obo:ENVO_01001488 ,
+                              cco:Aircraft ,
+                              OEO:OEO_00010292 ;
               OEO:OEO_00020426 "https://github.com/OpenEnergyPlatform/open-transport-ontology/issues/42" .
 
 
 ###  https://w3id.org/oto/OTO_00020079
 :OTO_00020079 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020078 ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> "A helicopter is a type of air vehicle in which lift and thrust are supplied by spinning rotors."@en ;
+              obo:IAO_0000115 "A helicopter is a type of air vehicle in which lift and thrust are supplied by spinning rotors."@en ;
               rdfs:label "helicopter"@en ;
-              <http://www.w3.org/2004/02/skos/core#closeMatch> "https://openenergyplatform.org/ontology/oeo/OEO_00010294" ;
+              skos:closeMatch OEO:OEO_00010294 ;
               OEO:OEO_00020426 "https://github.com/OpenEnergyPlatform/open-transport-ontology/issues/42" .
 
 
 ###  https://w3id.org/oto/OTO_00020080
 :OTO_00020080 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020078 ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> "An airplane is a fixed wing air vehicle that flies through the air."@en ;
+              obo:IAO_0000115 "An airplane is a fixed wing air vehicle that flies through the air."@en ;
               rdfs:label "airplane"@en ;
-              <http://www.w3.org/2004/02/skos/core#closeMatch> "https://openenergyplatform.org/ontology/oeo/OEO_00010293" ;
+              skos:closeMatch OEO:OEO_00010293 ;
               OEO:OEO_00020426 "https://github.com/OpenEnergyPlatform/open-transport-ontology/issues/42" .
 
 
 ###  https://w3id.org/oto/OTO_00020081
 :OTO_00020081 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020090 ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> "An Automobile is a road vehicle with a motor and wheels which drives on roads. They primarily transport passengers."@en ;
-              <http://purl.obolibrary.org/obo/IAO_0000118> "car"@en ;
+              obo:IAO_0000115 "An Automobile is a road vehicle with a motor and wheels which drives on roads. They primarily transport passengers."@en ;
+              obo:IAO_0000118 "car"@en ;
               rdfs:label "automobile"@en ;
-              <http://www.w3.org/2004/02/skos/core#closeMatch> "http://www.ontologyrepository.com/CommonCoreOntologies/Automobile" ,
-                                                               "https://openenergyplatform.org/ontology/oeo/OEO_00010276" ;
+              skos:closeMatch cco:Automobile ,
+                              OEO:OEO_00010276 ;
               OEO:OEO_00020426 "https://github.com/OpenEnergyPlatform/open-transport-ontology/issues/42" .
 
 
 ###  https://w3id.org/oto/OTO_00020082
 :OTO_00020082 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020077 ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
+              obo:IAO_0000115 ""@en ;
               rdfs:label "traffic management device"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020083
 :OTO_00020083 rdf:type owl:Class ;
-              rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000030> ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
+              rdfs:subClassOf obo:BFO_0000030 ;
+              obo:IAO_0000115 ""@en ;
               rdfs:label "natural object"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020084
 :OTO_00020084 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020083 ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
+              obo:IAO_0000115 ""@en ;
               rdfs:label "tree"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020085
 :OTO_00020085 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020064 ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
-              <http://purl.obolibrary.org/obo/IAO_0000118> "Nachladeeinrichtung"@de ;
+              obo:IAO_0000115 ""@en ;
+              obo:IAO_0000118 "Nachladeeinrichtung"@de ;
               rdfs:label "relaoding mechanism"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020086
 :OTO_00020086 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020069 ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
+              obo:IAO_0000115 ""@en ;
               rdfs:label "Underground"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020087
 :OTO_00020087 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020064 ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
+              obo:IAO_0000115 ""@en ;
               rdfs:label "Building"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020088
 :OTO_00020088 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020063 ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> "A water vehicle is a vehicle that traveling on or in water."@en ;
+              obo:IAO_0000115 "A water vehicle is a vehicle that traveling on or in water."@en ;
               rdfs:label "water vehicle"@en ;
               OEO:OEO_00020426 "https://github.com/OpenEnergyPlatform/open-transport-ontology/issues/42" .
 
@@ -742,7 +705,7 @@ xsd:string rdf:type rdfs:Datatype .
 ###  https://w3id.org/oto/OTO_00020090
 :OTO_00020090 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020063 ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> "A road vehicle is a vehicle that travels on roads."@en ;
+              obo:IAO_0000115 "A road vehicle is a vehicle that travels on roads."@en ;
               rdfs:label "road vehicle"@en ;
               OEO:OEO_00020426 "https://github.com/OpenEnergyPlatform/open-transport-ontology/issues/42" .
 
@@ -750,26 +713,26 @@ xsd:string rdf:type rdfs:Datatype .
 ###  https://w3id.org/oto/OTO_00020091
 :OTO_00020091 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020090 ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> "A motorcycle is a two or three-wheeled motor vehicle."@en ;
-              <http://purl.obolibrary.org/obo/IAO_0000118> "bike"@en ,
-                                                           "motorbike"@en ,
-                                                           "trike"@en ;
+              obo:IAO_0000115 "A motorcycle is a two or three-wheeled motor vehicle."@en ;
+              obo:IAO_0000118 "bike"@en ,
+                              "motorbike"@en ,
+                              "trike"@en ;
               rdfs:label "motorcycle"@en ;
-              <http://www.w3.org/2004/02/skos/core#closeMatch> "http://purl.obolibrary.org/obo/ENVO_01000615" ,
-                                                               "http://www.ontologyrepository.com/CommonCoreOntologies/Motorcycle" ,
-                                                               "https://openenergyplatform.org/ontology/oeo/OEO_00010284" ;
+              skos:closeMatch obo:ENVO_01000615 ,
+                              cco:Motorcycle ,
+                              OEO:OEO_00010284 ;
               OEO:OEO_00020426 "https://github.com/OpenEnergyPlatform/open-transport-ontology/issues/42" .
 
 
 ###  https://w3id.org/oto/OTO_00020092
 :OTO_00020092 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020090 ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> "A bicycle is a human powered pedal driven single track road vehicle with two wheels attached to a frame, one behind the other."@en ;
-              <http://purl.obolibrary.org/obo/IAO_0000118> "Bike"@en ;
+              obo:IAO_0000115 "A bicycle is a human powered pedal driven single track road vehicle with two wheels attached to a frame, one behind the other."@en ;
+              obo:IAO_0000118 "Bike"@en ;
               rdfs:label "bicycle"@en ;
-              <http://www.w3.org/2004/02/skos/core#closeMatch> "http://purl.obolibrary.org/obo/ENVO_01000614" ,
-                                                               "http://www.ontologyrepository.com/CommonCoreOntologies/Bicycle" ,
-                                                               "https://openenergyplatform.org/ontology/oeo/OEO_00010279" ;
+              skos:closeMatch obo:ENVO_01000614 ,
+                              cco:Bicycle ,
+                              OEO:OEO_00010279 ;
               OEO:OEO_00020426 "https://github.com/OpenEnergyPlatform/open-transport-ontology/issues/42" .
 
 
@@ -782,300 +745,302 @@ xsd:string rdf:type rdfs:Datatype .
 ###  https://w3id.org/oto/OTO_00020094
 :OTO_00020094 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020090 ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> "A bus is a road vehicle that transports significantly more passengers than an average automobile."@en ;
-              <http://purl.obolibrary.org/obo/IAO_0000118> "autobus"@en ,
-                                                           "omnibus"@en ;
+              obo:IAO_0000115 "A bus is a road vehicle that transports significantly more passengers than an average automobile."@en ;
+              obo:IAO_0000118 "autobus"@en ,
+                              "omnibus"@en ;
               rdfs:label "bus"@en ;
-              <http://www.w3.org/2004/02/skos/core#closeMatch> "http://purl.obolibrary.org/obo/ENVO_01000611" ,
-                                                               "https://openenergyplatform.org/ontology/oeo/OEO_00010277" ;
+              skos:closeMatch obo:ENVO_01000611 ,
+                              OEO:OEO_00010277 ;
               OEO:OEO_00020426 "https://github.com/OpenEnergyPlatform/open-transport-ontology/issues/42" .
 
 
 ###  https://w3id.org/oto/OTO_00020095
 :OTO_00020095 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020082 ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
+              obo:IAO_0000115 ""@en ;
               rdfs:label "traffic signal"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020096
 :OTO_00020096 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020095 ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
+              obo:IAO_0000115 ""@en ;
               rdfs:label "traffic light"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020097
 :OTO_00020097 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020082 ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
-              <http://purl.obolibrary.org/obo/IAO_0000118> "Zählstelle"@de ;
+              obo:IAO_0000115 ""@en ;
+              obo:IAO_0000118 "Zählstelle"@de ;
               rdfs:label "metering point"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020098
 :OTO_00020098 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020082 ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
+              obo:IAO_0000115 ""@en ;
               rdfs:label "Barrier"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020099
 :OTO_00020099 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020064 ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
-              <http://purl.obolibrary.org/obo/IAO_0000118> "Boardstein"@de ;
+              obo:IAO_0000115 ""@en ;
+              obo:IAO_0000118 "Boardstein"@de ;
               rdfs:label "curb"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020100
 :OTO_00020100 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020066 ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
+              obo:IAO_0000115 ""@en ;
               rdfs:label "Auslegemast"@de .
 
 
 ###  https://w3id.org/oto/OTO_00020101
 :OTO_00020101 rdf:type owl:Class ;
-              rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000027> ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> "A population is an aggregate of people in a spatial region."@en ;
+              rdfs:subClassOf obo:BFO_0000027 ;
+              obo:IAO_0000115 "A population is an aggregate of people in a spatial region."@en ;
               rdfs:label "population"@en ;
-              <http://www.w3.org/2004/02/skos/core#exactMatch> "https://openenergyplatform.org/ontology/oeo/OEO_00230013" .
+              skos:exactMatch OEO:OEO_00230013 .
 
 
 ###  https://w3id.org/oto/OTO_00020102
 :OTO_00020102 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020101 ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
+              obo:IAO_0000115 ""@en ;
               rdfs:label "synthetic population"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020103
 :OTO_00020103 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020101 ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> "The labour force is the population of people ages 15 and older who supply labour to the production of goods and services.  It includes people who are currently employed and people who are unemployed but seeking work as well as first-time job-seekers"@en ;
+              obo:IAO_0000115 "The labour force is the population of people ages 15 and older who supply labour to the production of goods and services.  It includes people who are currently employed and people who are unemployed but seeking work as well as first-time job-seekers"@en ;
               rdfs:label "labour force"@en ;
-              <http://www.w3.org/2004/02/skos/core#exactMatch> "https://openenergyplatform.org/ontology/oeo/OEO_00230016" .
+              skos:exactMatch OEO:OEO_00230016 .
 
 
 ###  https://w3id.org/oto/OTO_00020104
 :OTO_00020104 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020101 ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> "A rural population is a population living in rural areas, as defined by national statistical offices."@en ;
+              obo:IAO_0000115 "A rural population is a population living in rural areas, as defined by national statistical offices."@en ;
               rdfs:label "rural population"@en ;
-              <http://www.w3.org/2004/02/skos/core#exactMatch> "https://openenergyplatform.org/ontology/oeo/OEO_00230015" .
+              skos:exactMatch OEO:OEO_00230015 .
 
 
 ###  https://w3id.org/oto/OTO_00020105
 :OTO_00020105 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020101 ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> "An urban population is a population living in urban areas, as defined by national statistical offices."@en ;
+              obo:IAO_0000115 "An urban population is a population living in urban areas, as defined by national statistical offices."@en ;
               rdfs:label "urban population"@en ;
-              <http://www.w3.org/2004/02/skos/core#exactMatch> "https://openenergyplatform.org/ontology/oeo/OEO_00230014" .
+              skos:exactMatch OEO:OEO_00230014 .
 
 
 ###  https://w3id.org/oto/OTO_00020106
 :OTO_00020106 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020101 ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> "The working age population is the population of people aged 15 to 65."@en ;
+              obo:IAO_0000115 "The working age population is the population of people aged 15 to 65."@en ;
               rdfs:label "working age population"@en ;
-              <http://www.w3.org/2004/02/skos/core#exactMatch> "https://openenergyplatform.org/ontology/oeo/OEO_00230017" .
+              skos:exactMatch OEO:OEO_00230017 .
 
 
 ###  https://w3id.org/oto/OTO_00020107
 :OTO_00020107 rdf:type owl:Class ;
-              rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000027> ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
-              <http://purl.obolibrary.org/obo/IAO_0000118> "vehicle stock"@en ;
+              rdfs:subClassOf obo:BFO_0000027 ;
+              obo:IAO_0000115 ""@en ;
+              obo:IAO_0000118 "vehicle stock"@en ;
               rdfs:label "vehicle fleet"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020108
 :OTO_00020108 rdf:type owl:Class ;
-              rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000027> ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
+              rdfs:subClassOf obo:BFO_0000027 ;
+              obo:IAO_0000115 ""@en ;
               rdfs:label "charging infrastructure"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020109
 :OTO_00020109 rdf:type owl:Class ;
-              rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000027> ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
+              rdfs:subClassOf obo:BFO_0000027 ;
+              obo:IAO_0000115 ""@en ;
               rdfs:label "railway system"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020110
 :OTO_00020110 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020112 ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
-              rdfs:label "road transport"@en .
+              obo:IAO_0000115 ""@en ;
+              rdfs:label "road transportation network"@en ;
+              OEO:OEO_00020426 "https://github.com/OpenEnergyPlatform/open-transport-ontology/issues/83" .
 
 
 ###  https://w3id.org/oto/OTO_00020111
 :OTO_00020111 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020122 ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
+              obo:IAO_0000115 ""@en ;
               rdfs:label "Settlement"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020112
 :OTO_00020112 rdf:type owl:Class ;
-              rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000027> ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
-              <http://purl.obolibrary.org/obo/IAO_0000118> "Verkehrsnetz"@de ;
+              rdfs:subClassOf obo:BFO_0000027 ;
+              obo:IAO_0000115 ""@en ;
+              obo:IAO_0000118 "Verkehrsnetz"@de ;
               rdfs:label "Transportation network"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020113
 :OTO_00020113 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020112 ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
-              rdfs:label "rail transport"@en .
+              obo:IAO_0000115 ""@en ;
+              rdfs:label "rail transportation network"@en ;
+              OEO:OEO_00020426 "https://github.com/OpenEnergyPlatform/open-transport-ontology/issues/83" .
 
 
 ###  https://w3id.org/oto/OTO_00020114
 :OTO_00020114 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020109 ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
-              <http://purl.obolibrary.org/obo/IAO_0000118> "Gleisinfrastruktur"@de ;
+              obo:IAO_0000115 ""@en ;
+              obo:IAO_0000118 "Gleisinfrastruktur"@de ;
               rdfs:label "Railway infrastructure"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020115
 :OTO_00020115 rdf:type owl:Class ;
-              rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000027> ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
-              <http://purl.obolibrary.org/obo/IAO_0000118> "Verkehrsinfrastruktur"@de ;
+              rdfs:subClassOf obo:BFO_0000027 ;
+              obo:IAO_0000115 ""@en ;
+              obo:IAO_0000118 "Verkehrsinfrastruktur"@de ;
               rdfs:label "Transportation infrastructure"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020116
 :OTO_00020116 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020117 ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
+              obo:IAO_0000115 ""@en ;
               rdfs:label "recreational traffic"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020117
 :OTO_00020117 rdf:type owl:Class ;
-              rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000027> ;
+              rdfs:subClassOf obo:BFO_0000027 ;
               rdfs:label "traffic"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020118
 :OTO_00020118 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020117 ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
+              obo:IAO_0000115 ""@en ;
               rdfs:label "passenger traffic"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020119
 :OTO_00020119 rdf:type owl:Class ;
-              rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000027> ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
+              rdfs:subClassOf obo:BFO_0000027 ;
+              obo:IAO_0000115 ""@en ;
               rdfs:label "transport"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020120
 :OTO_00020120 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020119 ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
+              obo:IAO_0000115 ""@en ;
               rdfs:label "transport of good"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020121
 :OTO_00020121 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020119 ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
-              rdfs:label "long-distrance transport"@en .
+              obo:IAO_0000115 ""@en ;
+              rdfs:label "long-distance transport"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020122
 :OTO_00020122 rdf:type owl:Class ;
-              rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000027> ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
-              <http://purl.obolibrary.org/obo/IAO_0000118> "Bebauung"@de ;
+              rdfs:subClassOf obo:BFO_0000027 ;
+              obo:IAO_0000115 ""@en ;
+              obo:IAO_0000118 "Bebauung"@de ;
               rdfs:label "Built-up land"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020123
 :OTO_00020123 rdf:type owl:Class ;
-              rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000027> ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
+              rdfs:subClassOf obo:BFO_0000027 ;
+              obo:IAO_0000115 ""@en ;
               rdfs:label "drivetrain"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020124
 :OTO_00020124 rdf:type owl:Class ;
-              rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000027> ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> "A portion of matter is an aggregate of material entities that have a state of matter."@en ;
+              rdfs:subClassOf obo:BFO_0000027 ;
+              obo:IAO_0000115 "A portion of matter is an aggregate of material entities that have a state of matter."@en ;
               rdfs:label "portion of matter"@en ;
-              <http://www.w3.org/2004/02/skos/core#exactMatch> "https://openenergyplatform.org/ontology/oeo/OEO_00000331" .
+              skos:exactMatch OEO:OEO_00000331 .
 
 
 ###  https://w3id.org/oto/OTO_00020125
 :OTO_00020125 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020124 ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> "A fuel is a portion of matter that has the disposition to be an energy carrier and that has a fuel role."@en ;
+              obo:IAO_0000115 "A fuel is a portion of matter that has the disposition to be an energy carrier and that has a fuel role."@en ;
               rdfs:label "fuel"@en ;
-              <http://www.w3.org/2004/02/skos/core#exactMatch> "https://openenergyplatform.org/ontology/oeo/OEO_00000173" .
+              skos:exactMatch OEO:OEO_00000173 .
 
 
 ###  https://w3id.org/oto/OTO_00020126
 :OTO_00020126 rdf:type owl:Class ;
-              rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000027> ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
+              rdfs:subClassOf obo:BFO_0000027 ;
+              obo:IAO_0000115 ""@en ;
               rdfs:label "aerosol"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020127
 :OTO_00020127 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020138 ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> "A model is a continuant to represent a system and its behaviours in a simplified or idealised way."@en ;
+              obo:IAO_0000115 "A model is a continuant to represent a system and its behaviours in a simplified or idealised way."@en ;
               rdfs:label "model"@de ;
-              <http://www.w3.org/2004/02/skos/core#exactMatch> "https://openenergyplatform.org/ontology/oeo/OEO_00020352" .
+              skos:exactMatch OEO:OEO_00020352 .
 
 
 ###  https://w3id.org/oto/OTO_00020128
 :OTO_00020128 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020141 ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
+              obo:IAO_0000115 ""@en ;
               rdfs:label "company"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020129
 :OTO_00020129 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020141 ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
+              obo:IAO_0000115 ""@en ;
               rdfs:label "Verein"@de .
 
 
 ###  https://w3id.org/oto/OTO_00020130
 :OTO_00020130 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020141 ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
+              obo:IAO_0000115 ""@en ;
               rdfs:label "public transport association"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020131
 :OTO_00020131 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020127 ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
+              obo:IAO_0000115 ""@en ;
               rdfs:label "digital elevation model"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020132
 :OTO_00020132 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020127 ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
-              <http://purl.obolibrary.org/obo/IAO_0000118> "Stadtmodell"@de ;
+              obo:IAO_0000115 ""@en ;
+              obo:IAO_0000118 "Stadtmodell"@de ;
               rdfs:label "urban model"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020133
 :OTO_00020133 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020127 ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
+              obo:IAO_0000115 ""@en ;
               rdfs:label "street topography"@en .
 
 
@@ -1088,38 +1053,38 @@ xsd:string rdf:type rdfs:Datatype .
 ###  https://w3id.org/oto/OTO_00020135
 :OTO_00020135 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020127 ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
+              obo:IAO_0000115 ""@en ;
               rdfs:label "surface model"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020136
 :OTO_00020136 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020127 ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
+              obo:IAO_0000115 ""@en ;
               rdfs:label "terrain model"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020137
 :OTO_00020137 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020139 ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
+              obo:IAO_0000115 ""@en ;
               rdfs:label "traffic scenario"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020138
 :OTO_00020138 rdf:type owl:Class ;
-              rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000031> ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> "A generically dependent continuant that is about some thing."@en ;
+              rdfs:subClassOf obo:BFO_0000031 ;
+              obo:IAO_0000115 "A generically dependent continuant that is about some thing."@en ;
               rdfs:label "information content entity"@de ;
-              <http://www.w3.org/2004/02/skos/core#exactMatch> "http://purl.obolibrary.org/obo/IAO_0000030" .
+              skos:exactMatch obo:IAO_0000030 .
 
 
 ###  https://w3id.org/oto/OTO_00020139
 :OTO_00020139 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020138 ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> "A scenario is an information content entity that contains statements about a possible future development based on a coherent and internally consistent set of assumptions and their motivation."@en ;
+              obo:IAO_0000115 "A scenario is an information content entity that contains statements about a possible future development based on a coherent and internally consistent set of assumptions and their motivation."@en ;
               rdfs:label "scenario"@en ;
-              <http://www.w3.org/2004/02/skos/core#exactMatch> "https://openenergyplatform.org/ontology/oeo/OEO_00000364" .
+              skos:exactMatch OEO:OEO_00000364 .
 
 
 ###  https://w3id.org/oto/OTO_00020140
@@ -1130,301 +1095,301 @@ xsd:string rdf:type rdfs:Datatype .
 
 ###  https://w3id.org/oto/OTO_00020141
 :OTO_00020141 rdf:type owl:Class ;
-              rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000141> ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> "An organisation is an immaterial entity that has the organisation role and there exists some sort of legal framework that recognises the entity and its continued existence."@en ;
+              rdfs:subClassOf obo:BFO_0000141 ;
+              obo:IAO_0000115 "An organisation is an immaterial entity that has the organisation role and there exists some sort of legal framework that recognises the entity and its continued existence."@en ;
               rdfs:label "organisation"@en ;
-              <http://www.w3.org/2004/02/skos/core#exactMatch> "https://openenergyplatform.org/ontology/oeo/OEO_00030022" .
+              skos:exactMatch OEO:OEO_00030022 .
 
 
 ###  https://w3id.org/oto/OTO_00020142
 :OTO_00020142 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020141 ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> "Bundesamt für Straßenverkehr"@de ;
+              obo:IAO_0000115 "Bundesamt für Straßenverkehr"@de ;
               rdfs:label "BAST"@de .
 
 
 ###  https://w3id.org/oto/OTO_00020143
 :OTO_00020143 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020138 ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
-              <http://purl.obolibrary.org/obo/IAO_0000118> "Gleisgeometrie"@de ;
+              obo:IAO_0000115 ""@en ;
+              obo:IAO_0000118 "Gleisgeometrie"@de ;
               rdfs:label "track geometry"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020144
 :OTO_00020144 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020138 ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
-              <http://purl.obolibrary.org/obo/IAO_0000118> "Schienenlängsprofil"@de ;
+              obo:IAO_0000115 ""@en ;
+              obo:IAO_0000118 "Schienenlängsprofil"@de ;
               rdfs:label "Longitudinal rail profile"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020147
 :OTO_00020147 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020064 ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> "A transport network component is an artificial object that is part of a transport network."@en ;
+              obo:IAO_0000115 "A transport network component is an artificial object that is part of a transport network."@en ;
               rdfs:label "transport network component"@en ;
-              <http://www.w3.org/2004/02/skos/core#exactMatch> "https://openenergyplatform.org/ontology/oeo/OEO_00320021" .
+              skos:exactMatch OEO:OEO_00320021 .
 
 
 ###  https://w3id.org/oto/OTO_00020148
 :OTO_00020148 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020147 ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> "A bridge is a transport network component that spans a physical obstacle without blocking the way underneath."@en ;
+              obo:IAO_0000115 "A bridge is a transport network component that spans a physical obstacle without blocking the way underneath."@en ;
               rdfs:label "bridge"@en ;
-              <http://www.w3.org/2004/02/skos/core#exactMatch> "https://openenergyplatform.org/ontology/oeo/OEO_00320023" .
+              skos:exactMatch OEO:OEO_00320023 .
 
 
 ###  https://w3id.org/oto/OTO_00020149
 :OTO_00020149 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020147 ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> "A canal is a transport network component that is an artificially created waterway."@en ;
+              obo:IAO_0000115 "A canal is a transport network component that is an artificially created waterway."@en ;
               rdfs:label "canal"@en ;
-              <http://www.w3.org/2004/02/skos/core#exactMatch> "https://openenergyplatform.org/ontology/oeo/OEO_00320026" .
+              skos:exactMatch OEO:OEO_00320026 .
 
 
 ###  https://w3id.org/oto/OTO_00020150
 :OTO_00020150 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020147 ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> "A railway is a transport network component that can only be used by trains"@en ;
+              obo:IAO_0000115 "A railway is a transport network component that can only be used by trains"@en ;
               rdfs:label "railway"@en ;
-              <http://www.w3.org/2004/02/skos/core#exactMatch> "https://openenergyplatform.org/ontology/oeo/OEO_00320025" .
+              skos:exactMatch OEO:OEO_00320025 .
 
 
 ###  https://w3id.org/oto/OTO_00020151
 :OTO_00020151 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020147 ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> "A road is a transport network component with an artificial surface that allows transport for road vehicles."@en ;
+              obo:IAO_0000115 "A road is a transport network component with an artificial surface that allows transport for road vehicles."@en ;
               rdfs:label "road"@en ;
-              <http://www.w3.org/2004/02/skos/core#exactMatch> "https://openenergyplatform.org/ontology/oeo/OEO_00320022" .
+              skos:exactMatch OEO:OEO_00320022 .
 
 
 ###  https://w3id.org/oto/OTO_00020152
 :OTO_00020152 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020147 ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> "A transport hub is a transport network component that allows the exchange of people and/or goods."@en ;
+              obo:IAO_0000115 "A transport hub is a transport network component that allows the exchange of people and/or goods."@en ;
               rdfs:label "transport hub"@en ;
-              <http://www.w3.org/2004/02/skos/core#exactMatch> "https://openenergyplatform.org/ontology/oeo/OEO_00320027" .
+              skos:exactMatch OEO:OEO_00320027 .
 
 
 ###  https://w3id.org/oto/OTO_00020153
 :OTO_00020153 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020152 ;
               rdfs:label "airport"@en ;
-              <http://www.w3.org/2004/02/skos/core#exactMatch> "An airport is a transport hub for airplanes."@en ,
-                                                               "https://openenergyplatform.org/ontology/oeo/OEO_00320035" .
+              obo:IAO_0000115 "An airport is a transport hub for airplanes."@en ;
+              skos:exactMatch OEO:OEO_00320035 .
 
 
 ###  https://w3id.org/oto/OTO_00020154
 :OTO_00020154 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020152 ;
               rdfs:label "bus station"@en ;
-              <http://www.w3.org/2004/02/skos/core#exactMatch> "A bus station is a transport hub for busses." ,
-                                                               "https://openenergyplatform.org/ontology/oeo/OEO_00320031" .
+              obo:IAO_0000115 "A bus station is a transport hub for busses."@en ;
+              skos:exactMatch  OEO:OEO_00320031 .
 
 
 ###  https://w3id.org/oto/OTO_00020155
 :OTO_00020155 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020152 ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> "A port is a transport hub for ships."@en ;
+              obo:IAO_0000115 "A port is a transport hub for ships."@en ;
               rdfs:label "port"@en ;
-              <http://www.w3.org/2004/02/skos/core#exactMatch> "https://openenergyplatform.org/ontology/oeo/OEO_00320032" .
+              skos:exactMatch OEO:OEO_00320032 .
 
 
 ###  https://w3id.org/oto/OTO_00020156
 :OTO_00020156 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020152 ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> "A train station is a transport hub for trains."@en ;
+              obo:IAO_0000115 "A train station is a transport hub for trains."@en ;
               rdfs:label "train station"@en ;
-              <http://www.w3.org/2004/02/skos/core#exactMatch> "https://openenergyplatform.org/ontology/oeo/OEO_00320028" .
+              skos:exactMatch OEO:OEO_00320028 .
 
 
 ###  https://w3id.org/oto/OTO_00020157
 :OTO_00020157 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020138 ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
-              <http://purl.obolibrary.org/obo/IAO_0000118> "Gleisachse"@de ;
+              obo:IAO_0000115 ""@en ;
+              obo:IAO_0000118 "Gleisachse"@de ;
               rdfs:label "track centerline"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020158
 :OTO_00020158 rdf:type owl:Class ;
-              rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000009> ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
+              rdfs:subClassOf obo:BFO_0000009 ;
+              obo:IAO_0000115 ""@en ;
               rdfs:label "mobile cell"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020159
 :OTO_00020159 rdf:type owl:Class ;
-              rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000026> ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
-              <http://purl.obolibrary.org/obo/IAO_0000118> "Bewegungspfad"@de ;
+              rdfs:subClassOf obo:BFO_0000026 ;
+              obo:IAO_0000115 ""@en ;
+              obo:IAO_0000118 "Bewegungspfad"@de ;
               rdfs:label "object track"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020160
 :OTO_00020160 rdf:type owl:Class ;
-              rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000026> ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
-              <http://purl.obolibrary.org/obo/IAO_0000118> "Trajektoriendaten"@de ;
+              rdfs:subClassOf obo:BFO_0000026 ;
+              obo:IAO_0000115 ""@en ;
+              obo:IAO_0000118 "Trajektoriendaten"@de ;
               rdfs:label "trajectory data"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020161
 :OTO_00020161 rdf:type owl:Class ;
-              rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000026> ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
-              <http://purl.obolibrary.org/obo/IAO_0000118> "Arbeitsweg"@de ;
+              rdfs:subClassOf obo:BFO_0000026 ;
+              obo:IAO_0000115 ""@en ;
+              obo:IAO_0000118 "Arbeitsweg"@de ;
               rdfs:label "Commute"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020162
 :OTO_00020162 rdf:type owl:Class ;
-              rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000018> ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
+              rdfs:subClassOf obo:BFO_0000018 ;
+              obo:IAO_0000115 ""@en ;
               rdfs:label "position"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020163
 :OTO_00020163 rdf:type owl:Class ;
-              rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000009> ;
+              rdfs:subClassOf obo:BFO_0000009 ;
               rdfs:label "protected areas"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020164
 :OTO_00020164 rdf:type owl:Class ;
-              rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000006> ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> "A region of relevance is a spatial region that is used in a study or analysis, or is part of spatial planning."@en ;
+              rdfs:subClassOf obo:BFO_0000006 ;
+              obo:IAO_0000115 "A region of relevance is a spatial region that is used in a study or analysis, or is part of spatial planning."@en ;
               rdfs:label "region of relevance"@en ;
-              <http://www.w3.org/2004/02/skos/core#exactMatch> "https://openenergyplatform.org/ontology/oeo/OEO_00360020" .
+              skos:exactMatch OEO:OEO_00360020 .
 
 
 ###  https://w3id.org/oto/OTO_00020165
 :OTO_00020165 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020164 ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> "A protected area is a region of relevance that has the protected area role."@en ;
+              obo:IAO_0000115 "A protected area is a region of relevance that has the protected area role."@en ;
               rdfs:label "protected area"@en ;
-              <http://www.w3.org/2004/02/skos/core#exactMatch> "https://openenergyplatform.org/ontology/oeo/OEO_00240022"@en .
+              skos:exactMatch OEO:OEO_00240022 .
 
 
 ###  https://w3id.org/oto/OTO_00020166
 :OTO_00020166 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020164 ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> "A suitable region is a region of relevance that has the suitable region role."@en ;
+              obo:IAO_0000115 "A suitable region is a region of relevance that has the suitable region role."@en ;
               rdfs:label "suitable area"@en ;
-              <http://www.w3.org/2004/02/skos/core#exactMatch> "https://openenergyplatform.org/ontology/oeo/OEO_00360031" .
+              skos:exactMatch OEO:OEO_00360031 .
 
 
 ###  https://w3id.org/oto/OTO_00020167
 :OTO_00020167 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020164 ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
-              <http://purl.obolibrary.org/obo/IAO_0000118> "räumlicher interpretations- und Gültigkeitsbereich"@de ;
+              obo:IAO_0000115 ""@en ;
+              obo:IAO_0000118 "räumlicher interpretations- und Gültigkeitsbereich"@de ;
               rdfs:label "spatial scope of interpretation and validity"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020168
 :OTO_00020168 rdf:type owl:Class ;
-              rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000146> ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
+              rdfs:subClassOf obo:BFO_0000146 ;
+              obo:IAO_0000115 ""@en ;
               rdfs:label "Cycling path"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020169
 :OTO_00020169 rdf:type owl:Class ;
-              rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000146> ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
+              rdfs:subClassOf obo:BFO_0000146 ;
+              obo:IAO_0000115 ""@en ;
               rdfs:label "street"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020170
 :OTO_00020170 rdf:type owl:Class ;
-              rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000146> ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
+              rdfs:subClassOf obo:BFO_0000146 ;
+              obo:IAO_0000115 ""@en ;
               rdfs:label "sidewalk"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020171
 :OTO_00020171 rdf:type owl:Class ;
-              rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000146> ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
+              rdfs:subClassOf obo:BFO_0000146 ;
+              obo:IAO_0000115 ""@en ;
               rdfs:label "railway track"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020172
 :OTO_00020172 rdf:type owl:Class ;
-              rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000146> ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
+              rdfs:subClassOf obo:BFO_0000146 ;
+              obo:IAO_0000115 ""@en ;
               rdfs:label "water way"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020173
 :OTO_00020173 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020169 ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
+              obo:IAO_0000115 ""@en ;
               rdfs:label "highway"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020174
 :OTO_00020174 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020173 ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
+              obo:IAO_0000115 ""@en ;
               rdfs:label "federal highway"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020175
 :OTO_00020175 rdf:type owl:Class ;
-              rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000038> ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
-              <http://purl.obolibrary.org/obo/IAO_0000118> "business hours"@en ;
+              rdfs:subClassOf obo:BFO_0000038 ;
+              obo:IAO_0000115 ""@en ;
+              obo:IAO_0000118 "business hours"@en ;
               rdfs:label "opening hours"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020176
 :OTO_00020176 rdf:type owl:Class ;
-              rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000038> ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
+              rdfs:subClassOf obo:BFO_0000038 ;
+              obo:IAO_0000115 ""@en ;
               rdfs:label "visiting hours"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020177
 :OTO_00020177 rdf:type owl:Class ;
-              rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000035> ;
+              rdfs:subClassOf obo:BFO_0000035 ;
               rdfs:label "departures"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020178
 :OTO_00020178 rdf:type owl:Class ;
-              rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000035> ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
+              rdfs:subClassOf obo:BFO_0000035 ;
+              obo:IAO_0000115 ""@en ;
               rdfs:label "arrivals"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020179
 :OTO_00020179 rdf:type owl:Class ;
-              rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000035> ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
+              rdfs:subClassOf obo:BFO_0000035 ;
+              obo:IAO_0000115 ""@en ;
               rdfs:label "stop"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020180
 :OTO_00020180 rdf:type owl:Class ;
-              rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000144> ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
+              rdfs:subClassOf obo:BFO_0000144 ;
+              obo:IAO_0000115 ""@en ;
               rdfs:label "wear"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020181
 :OTO_00020181 rdf:type owl:Class ;
-              rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000144> ;
+              rdfs:subClassOf obo:BFO_0000144 ;
               rdfs:comment "Handlungen/Vorgänge bei Luftfahrt, Flughafenwesen"@de ;
               rdfs:label "procedures at airports"@de .
 
 
 ###  https://w3id.org/oto/OTO_00020182
 :OTO_00020182 rdf:type owl:Class ;
-              rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000144> ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> "A mode of transport is a method or way of traveling or of transporting participants in a journey."@en ;
+              rdfs:subClassOf obo:BFO_0000144 ;
+              obo:IAO_0000115 "A mode of transport is a method or way of traveling or of transporting participants in a journey."@en ;
               rdfs:label "mode of transport"@en ;
               OEO:OEO_00020426 "https://github.com/OpenEnergyPlatform/open-transport-ontology/issues/41"@en .
 
@@ -1432,8 +1397,8 @@ xsd:string rdf:type rdfs:Datatype .
 ###  https://w3id.org/oto/OTO_00020184
 :OTO_00020184 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020182 ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> "Air transport is a mode of transport which uses air vehicles."@en ;
-              <http://purl.obolibrary.org/obo/IAO_0000118> "aviation"@en ;
+              obo:IAO_0000115 "Air transport is a mode of transport which uses air vehicles."@en ;
+              obo:IAO_0000118 "aviation"@en ;
               rdfs:label "air transport"@en ;
               OEO:OEO_00020426 "https://github.com/OpenEnergyPlatform/open-transport-ontology/issues/41"@en .
 
@@ -1441,9 +1406,9 @@ xsd:string rdf:type rdfs:Datatype .
 ###  https://w3id.org/oto/OTO_00020185
 :OTO_00020185 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020182 ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> "Water transport is a mode of transport which occurs on or in water."@en ;
-              <http://purl.obolibrary.org/obo/IAO_0000118> "sea transport"@en ,
-                                                           "ship transport"@en ;
+              obo:IAO_0000115 "Water transport is a mode of transport which occurs on or in water."@en ;
+              obo:IAO_0000118 "sea transport"@en ,
+                              "ship transport"@en ;
               rdfs:label "water transport"@en ;
               OEO:OEO_00020426 "https://github.com/OpenEnergyPlatform/open-transport-ontology/issues/41"@en .
 
@@ -1451,140 +1416,149 @@ xsd:string rdf:type rdfs:Datatype .
 ###  https://w3id.org/oto/OTO_00020186
 :OTO_00020186 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020182 ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> "Ground transport is a mode of transport which occurs on a solid surface.."@en ;
+              obo:IAO_0000115 "Ground transport is a mode of transport which occurs on a solid surface.."@en ;
               rdfs:label "ground transport"@en ;
               OEO:OEO_00020426 "https://github.com/OpenEnergyPlatform/open-transport-ontology/issues/41"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020187
 :OTO_00020187 rdf:type owl:Class ;
-              rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000144> ;
+              rdfs:subClassOf obo:BFO_0000144 ;
               rdfs:label "non-motorised transport"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020188
 :OTO_00020188 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020187 ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
+              obo:IAO_0000115 ""@en ;
               rdfs:label "walk"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020189
 :OTO_00020189 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020190 ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
+              obo:IAO_0000115 ""@en ;
               rdfs:label "regional public transport"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020190
 :OTO_00020190 rdf:type owl:Class ;
-              rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000144> ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
+              rdfs:subClassOf obo:BFO_0000144 ;
+              obo:IAO_0000115 ""@en ;
               rdfs:label "regional transport"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020191
 :OTO_00020191 rdf:type owl:Class ;
-              rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000144> ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
+              rdfs:subClassOf obo:BFO_0000144 ;
+              obo:IAO_0000115 ""@en ;
               rdfs:label "public transport"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020192
 :OTO_00020192 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020193 ;
-              rdfs:label "simulation"@en .
+              obo:IAO_0000115 "Modeling or imitative representation of real-world processes, events, or systems, often using computer programs." ;
+              rdfs:label "simulation"@en ;
+              skos:exactMatch <http://rdf-vocabulary.ddialliance.org/cv/ModeOfCollection/5.0.1/4f502b5> ;
+              OEO:OEO_00020426 "https://github.com/OpenEnergyPlatform/open-transport-ontology/issues/49" .
 
 
 ###  https://w3id.org/oto/OTO_00020193
 :OTO_00020193 rdf:type owl:Class ;
-              rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000015> ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> "A model calculation is a process of solving mathematical equations of a model."@en ;
+              rdfs:subClassOf obo:BFO_0000015 ;
+              obo:IAO_0000115 "A model calculation is a process of solving mathematical equations of a model."@en ;
               rdfs:label "model calculation"@en ;
-              <http://www.w3.org/2004/02/skos/core#exactMatch> "https://openenergyplatform.org/ontology/oeo/OEO_00000275" .
+              skos:exactMatch OEO:OEO_00000275 .
 
 
 ###  https://w3id.org/oto/OTO_00020194
 :OTO_00020194 rdf:type owl:Class ;
-              rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000015> ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
+              rdfs:subClassOf obo:BFO_0000015 ;
+              obo:IAO_0000115 ""@en ;
               rdfs:label "data collection"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020195
 :OTO_00020195 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020194 ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
+              obo:IAO_0000115 ""@en ;
               rdfs:label "recording"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020196
 :OTO_00020196 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020195 ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
+              obo:IAO_0000115 ""@en ;
               rdfs:label "road side accident"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020197
 :OTO_00020197 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020195 ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
-              <http://purl.obolibrary.org/obo/IAO_0000118> "Mauterhebung"@de ;
+              obo:IAO_0000115 ""@en ;
+              obo:IAO_0000118 "Mauterhebung"@de ;
               rdfs:label "toll collection"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020198
 :OTO_00020198 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020195 ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
+              obo:IAO_0000115 ""@en ;
               rdfs:label "tracking"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020199
 :OTO_00020199 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020195 ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
+              obo:IAO_0000115 ""@en ;
               rdfs:label "measurement"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020200
 :OTO_00020200 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020194 ;
-              rdfs:label "observation"@en .
+              obo:IAO_0000115 "Registering by mechanical or electronic means, in a form that allows the information to be retrieved and/or reproduced. For example, images or sounds on disc or magnetic tape." ;
+              rdfs:label "observation"@en ;
+              skos:exactMatch <http://rdf-vocabulary.ddialliance.org/cv/ModeOfCollection/5.0.1/c5564d2> ;
+              OEO:OEO_00020426 "https://github.com/OpenEnergyPlatform/open-transport-ontology/issues/49" .
 
 
 ###  https://w3id.org/oto/OTO_00020201
 :OTO_00020201 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020200 ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
+              obo:IAO_0000115 ""@en ;
               rdfs:label "surveillance of conditions"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020202
 :OTO_00020202 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020194 ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
-              rdfs:label "survey"@en .
+              obo:IAO_0000115 "Data collection method in which the respondent reads or listens to the questions, and enters the responses by him/herself; no live interviewer is present, or participates in the questionnaire administration."@en ;
+              obo:IAO_0000118 "questionnaire" ;
+              rdfs:label "survey"@en ;
+              skos:exactMatch <http://rdf-vocabulary.ddialliance.org/cv/ModeOfCollection/5.0.1/35e4248> ;
+              OEO:OEO_00020426 "https://github.com/OpenEnergyPlatform/open-transport-ontology/issues/49" .
 
 
 ###  https://w3id.org/oto/OTO_00020203
 :OTO_00020203 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020202 ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
+              obo:IAO_0000115 ""@en ;
               rdfs:label "vehicle owner survey"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020204
 :OTO_00020204 rdf:type owl:Class ;
-              rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000015> ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
+              rdfs:subClassOf obo:BFO_0000015 ;
+              obo:IAO_0000115 ""@en ;
               rdfs:label "maintenance"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020205
 :OTO_00020205 rdf:type owl:Class ;
-              rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000015> ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
+              rdfs:subClassOf obo:BFO_0000015 ;
+              obo:IAO_0000115 ""@en ;
               rdfs:label "development"@en .
 
 
@@ -1597,21 +1571,21 @@ xsd:string rdf:type rdfs:Datatype .
 ###  https://w3id.org/oto/OTO_00020207
 :OTO_00020207 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020205 ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
+              obo:IAO_0000115 ""@en ;
               rdfs:label "population development"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020208
 :OTO_00020208 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020205 ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> ""@en ;
+              obo:IAO_0000115 ""@en ;
               rdfs:label "transport development"@en .
 
 
 ###  https://w3id.org/oto/OTO_00020209
 :OTO_00020209 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020182 ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> "Rail transport is a mode of transport which uses wheeled vehicles on rail tracks."@en ;
+              obo:IAO_0000115 "Rail transport is a mode of transport which uses wheeled vehicles on rail tracks."@en ;
               rdfs:label "rail transport"@en ;
               OEO:OEO_00020426 "https://github.com/OpenEnergyPlatform/open-transport-ontology/issues/41"@en .
 
@@ -1619,7 +1593,7 @@ xsd:string rdf:type rdfs:Datatype .
 ###  https://w3id.org/oto/OTO_00020210
 :OTO_00020210 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020182 ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> "Road transport is a mode of transport which occurs on roads."@en ;
+              obo:IAO_0000115 "Road transport is a mode of transport which occurs on roads."@en ;
               rdfs:label "road transport"@en ;
               OEO:OEO_00020426 "https://github.com/OpenEnergyPlatform/open-transport-ontology/issues/41" .
 
@@ -1627,7 +1601,7 @@ xsd:string rdf:type rdfs:Datatype .
 ###  https://w3id.org/oto/OTO_00020211
 :OTO_00020211 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020064 ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> "Means of transport are transport facilities used to transport participants in a journey."@en ;
+              obo:IAO_0000115 "Means of transport are transport facilities used to transport participants in a journey."@en ;
               rdfs:label "Means of Transport"@en ;
               OEO:OEO_00020426 "https://github.com/OpenEnergyPlatform/open-transport-ontology/issues/42" .
 
@@ -1635,17 +1609,17 @@ xsd:string rdf:type rdfs:Datatype .
 ###  https://w3id.org/oto/OTO_00020212
 :OTO_00020212 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020063 ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> "A space vehicle is a vehicle that is designed to travel and operate in outer space." ;
+              obo:IAO_0000115 "A space vehicle is a vehicle that is designed to travel and operate in outer space." ;
               rdfs:label "space vehicle"@en ;
-              <http://www.w3.org/2004/02/skos/core#closeMatch> "http://purl.obolibrary.org/obo/ENVO_01003000" ,
-                                                               "http://www.ontologyrepository.com/CommonCoreOntologies/Spacecraft" ;
+              skos:closeMatch obo:ENVO_01003000 ,
+                              cco:Spacecraft ;
               OEO:OEO_00020426 "https://github.com/OpenEnergyPlatform/open-transport-ontology/issues/42" .
 
 
 ###  https://w3id.org/oto/OTO_00020213
 :OTO_00020213 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020063 ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> "A drone is an vehicle with no human pilot, crew, or passengers on board, but rather is controlled remotely or is autonomous." ;
+              obo:IAO_0000115 "A drone is an vehicle with no human pilot, crew, or passengers on board, but rather is controlled remotely or is autonomous." ;
               rdfs:label "drone"@en ;
               OEO:OEO_00020426 "https://github.com/OpenEnergyPlatform/open-transport-ontology/issues/42" .
 
@@ -1653,8 +1627,8 @@ xsd:string rdf:type rdfs:Datatype .
 ###  https://w3id.org/oto/OTO_00020214
 :OTO_00020214 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020213 ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> "An air drone is a drone which flies in the air." ;
-              <http://purl.obolibrary.org/obo/IAO_0000118> "unmanned aircraft system"@en ;
+              obo:IAO_0000115 "An air drone is a drone which flies in the air." ;
+              obo:IAO_0000118 "unmanned aircraft system"@en ;
               rdfs:label "air drone"@en ;
               OEO:OEO_00020426 "https://github.com/OpenEnergyPlatform/open-transport-ontology/issues/42" .
 
@@ -1662,8 +1636,8 @@ xsd:string rdf:type rdfs:Datatype .
 ###  https://w3id.org/oto/OTO_00020215
 :OTO_00020215 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020213 ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> "A ground drone is a drone which moves along the ground."@en ;
-              <http://purl.obolibrary.org/obo/IAO_0000118> "unmanned areal vehicle"@en ;
+              obo:IAO_0000115 "A ground drone is a drone which moves along the ground."@en ;
+              obo:IAO_0000118 "unmanned areal vehicle"@en ;
               rdfs:label "ground drone"@en ;
               OEO:OEO_00020426 "https://github.com/OpenEnergyPlatform/open-transport-ontology/issues/42" .
 
@@ -1671,7 +1645,7 @@ xsd:string rdf:type rdfs:Datatype .
 ###  https://w3id.org/oto/OTO_00020216
 :OTO_00020216 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020213 ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> "A water drone is a drone which moves in or on water."@en ;
+              obo:IAO_0000115 "A water drone is a drone which moves in or on water."@en ;
               rdfs:label "water drone"@en ;
               OEO:OEO_00020426 "https://github.com/OpenEnergyPlatform/open-transport-ontology/issues/42" .
 
@@ -1679,7 +1653,7 @@ xsd:string rdf:type rdfs:Datatype .
 ###  https://w3id.org/oto/OTO_00020217
 :OTO_00020217 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020213 ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> "A space drone is a drone which moves in outer space."@en ;
+              obo:IAO_0000115 "A space drone is a drone which moves in outer space."@en ;
               rdfs:label "space drone"@en ;
               OEO:OEO_00020426 "https://github.com/OpenEnergyPlatform/open-transport-ontology/issues/42" .
 
@@ -1687,29 +1661,46 @@ xsd:string rdf:type rdfs:Datatype .
 ###  https://w3id.org/oto/OTO_00020218
 :OTO_00020218 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020088 ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> "A ship is a water vehicle designed for travel across the surface of a body of water."@en ;
-              <http://purl.obolibrary.org/obo/IAO_0000118> "boat"@en ,
-                                                           "waterborn vehicle"@en ;
+              obo:IAO_0000115 "A ship is a water vehicle designed for travel across the surface of a body of water."@en ;
+              obo:IAO_0000118 "boat"@en ,
+                              "waterborn vehicle"@en ;
               rdfs:label "ship"@en ;
-              <http://www.w3.org/2004/02/skos/core#closeMatch> "https://openenergyplatform.org/ontology/oeo/OEO_00010286" ;
+              skos:closeMatch OEO:OEO_00010286 ;
               OEO:OEO_00020426 "https://github.com/OpenEnergyPlatform/open-transport-ontology/issues/42" .
 
 
 ###  https://w3id.org/oto/OTO_00020219
 :OTO_00020219 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020063 ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> "A motorised vehicle is a vehicle that uses a motor for propulsion."@en ;
+              obo:IAO_0000115 "A motorised vehicle is a vehicle that uses a motor for propulsion."@en ;
               rdfs:label "motorised vehicle"@en ;
-              <http://www.w3.org/2004/02/skos/core#closeMatch> "https://openenergyplatform.org/ontology/oeo/OEO_00010291/" ;
+              skos:closeMatch OEO:OEO_00010291 ;
               OEO:OEO_00020426 "https://github.com/OpenEnergyPlatform/open-transport-ontology/issues/42" .
 
 
 ###  https://w3id.org/oto/OTO_00020220
 :OTO_00020220 rdf:type owl:Class ;
               rdfs:subClassOf :OTO_00020090 ;
-              <http://purl.obolibrary.org/obo/IAO_0000115> "A trailer is a non-self propelled vehicle that is designed and constructed to be towed by a power driven vehicle."@en ;
+              obo:IAO_0000115 "A trailer is a non-self propelled vehicle that is designed and constructed to be towed by a power driven vehicle."@en ;
               rdfs:label "trailer"@en ;
               OEO:OEO_00020426 "https://github.com/OpenEnergyPlatform/open-transport-ontology/issues/42" .
 
 
-###  Generated by the OWL API (version 4.5.25.2023-02-15T19:15:49Z) https://github.com/owlcs/owlapi
+###  https://w3id.org/oto/OTO_00020221
+:OTO_00020221 rdf:type owl:Class ;
+              rdfs:subClassOf :OTO_00020194 ;
+              obo:IAO_0000115 "Counting is the process to determine the number of material or immaterial objects within a given scope (e.g., within a specific area or timeframe)."@en ;
+              rdfs:label "counting"@de ;
+              OEO:OEO_00020426 "https://github.com/OpenEnergyPlatform/open-transport-ontology/issues/49" .
+
+
+###  https://w3id.org/oto/OTO_00020222
+:OTO_00020222 rdf:type owl:Class ;
+              rdfs:subClassOf :OTO_00020194 ;
+              obo:IAO_0000115 "Imaging is a process that produces an image of something"@en ;
+              rdfs:label "imaging"@de ;
+              skos:exactMatch <https://purl.allotrope.org/ontologies/process#AFP_0003774> ;
+              OEO:OEO_00020426 "https://github.com/OpenEnergyPlatform/open-transport-ontology/issues/49" .
+
+
+###  Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi
